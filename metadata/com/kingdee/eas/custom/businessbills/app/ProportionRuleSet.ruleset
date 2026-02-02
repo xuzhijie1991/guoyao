@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleSet xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.businessbills.app</package>
+    <name>ProportionRuleSet</name>
+    <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].alias</alias>
+    <description>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].description</description>
+    <userDefined>true</userDefined>
+    <expressions>
+        <groupExpression>
+            <id>987922b5-3faa-4b0e-b779-4d6f19bc6a92</id>
+            <parentID />
+            <source>entrys.provisionRatio=entrys.pyatyiClassify.proRatio</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>3db1a176-1849-4a69-9012-2e1c9dc5573e</id>
+            <parentID>987922b5-3faa-4b0e-b779-4d6f19bc6a92</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>BigDecimal</valueType>
+            <value />
+            <property>
+                <ownerID>d475ecaa-bc7f-4dee-970f-efc4edbbcd54</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d475ecaa-bc7f-4dee-970f-efc4edbbcd54</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>kdtEntrys.getCell(rowIndex,"provisionRatio")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d2a80630-788d-41a5-ad4a-3cd85515df49</id>
+            <parentID>987922b5-3faa-4b0e-b779-4d6f19bc6a92</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>BigDecimal</valueType>
+            <value />
+            <method>
+                <ownerID>5e2fb10a-81ec-4d7b-9b31-2b8029224df1</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>0b73bd96-ad7d-4cc7-9a39-6a04fa4f5510</id>
+                        <expressionID>d5c03da4-17e4-4e63-8a03-aa4ac1ef7591</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>713d423d-1c24-4587-add8-b6514619e0f0</id>
+                        <expressionID>97e7bd62-a80a-4618-baaa-cffbe046c5ed</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>5e2fb10a-81ec-4d7b-9b31-2b8029224df1</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d5c03da4-17e4-4e63-8a03-aa4ac1ef7591</id>
+            <parentID />
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>Object</valueType>
+            <value />
+            <property>
+                <ownerID>69087330-96c5-45a8-928d-7b4021147f97</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>69087330-96c5-45a8-928d-7b4021147f97</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)kdtEntrys.getCell(rowIndex,"pyatyiClassify")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>97e7bd62-a80a-4618-baaa-cffbe046c5ed</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>proRatio</value>
+        </simpleExpression>
+    </expressions>
+    <actions>
+        <action>
+            <id>88ea5d57-a6f5-44dd-b553-65f2507ab41b</id>
+            <name>entrys_provisionRatio_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].actions.action[entrys_provisionRatio_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].actions.action[entrys_provisionRatio_ActionInfo].description</description>
+            <expressionID>987922b5-3faa-4b0e-b779-4d6f19bc6a92</expressionID>
+        </action>
+    </actions>
+    <rules>
+        <conditionRule>
+            <name>entrys_provisionRatio_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="88ea5d57-a6f5-44dd-b553-65f2507ab41b" />
+                </action>
+            </actions>
+        </conditionRule>
+    </rules>
+    <resource>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].actions.action[entrys_provisionRatio_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_proRatio" />
+            <lang locale="zh_HK" value="攜帶字段屬性_proRatio" />
+            <lang locale="zh_TW" value="攜帶字段屬性_proRatio" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].actions.action[entrys_provisionRatio_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_proRatio" />
+            <lang locale="zh_HK" value="攜帶字段屬性_proRatio" />
+            <lang locale="zh_TW" value="攜帶字段屬性_proRatio" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="pyatyiClassify" />
+            <lang locale="zh_CN" value="pyatyiClassify" />
+            <lang locale="zh_TW" value="pyatyiClassify" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.ProportionRuleSet].rules.conditionRule[entrys_provisionRatio_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</ruleSet>
+

@@ -1,0 +1,3567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.bills.app</package>
+    <name>PaymentManagementQuery</name>
+    <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].description</description>
+    <userDefined>true</userDefined>
+    <reportDataSource />
+    <bizUnitPK>com.kingdee.eas.custom.bills.PaymentManagement</bizUnitPK>
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>PaymentManagement</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[PaymentManagement].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagement" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>auditor</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[auditor].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>creator</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[creator].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lastUpdateUser</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[lastUpdateUser].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementEntry" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>handler</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[handler].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_bizNumber</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_bizNumber].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="TenantContract" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_costType</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_costType].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.basedata.app" />
+                <key name="name" value="CostType" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_revObject</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_revObject].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.master.cssp.app" />
+                <key name="name" value="Supplier" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_payFund</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_payFund].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.basedata.app" />
+                <key name="name" value="PayFund" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_bankAccountName</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_bankAccountName].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.basedata.app" />
+                <key name="name" value="BankAccount" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>entrys_company</name>
+            <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_company].alias</alias>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="CompanyOrgUnit" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>NewUnit0</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="auditor" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit1</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit1].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit1" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit2</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="creator" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit3</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit3].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit3" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit4</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateUser" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit5</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>id</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>number</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bizDate</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[bizDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="bizDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bizDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>description</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[description].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="description" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="description" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>createTime</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[createTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="createTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="createTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateTime</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.number</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[auditor.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.name</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[auditor.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.number</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[creator.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.name</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[creator.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.number</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateUser.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.name</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateUser.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.id</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.number</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[handler.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.name</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[handler.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.seq</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.seq].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.seq" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="seq" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>NewUnit7</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit7].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit7" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit6</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit6].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit6" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="parent" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit9</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit9].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit9" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="handler" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit8</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit8].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit8" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Fivouchered</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[Fivouchered].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="Fivouchered" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="Fivouchered" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.eBankNumber</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.eBankNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>87a7ec11-ef41-4ffa-85f8-9807ca907246</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.eBankNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="eBankNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.bankDate</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>42ad1857-81d1-4273-a21c-987d00064d57</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.bankDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.payAmount</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payAmount].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>1601525b-fe31-4e79-bacc-c885878aebd2</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.payAmount" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payAmount" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.bankAccount</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccount].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2b092230-2b33-4be5-88bd-0e567ebfd1b3</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.bankAccount" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankAccount" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.recEbankNumber</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.recEbankNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>59e57fe6-353c-495d-b5c3-6022b122428f</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.recEbankNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="recEbankNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.bizNumber.number</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bizNumber.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ba2c6ba1-dca7-4371-9ca1-3622f6c39866</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.bizNumber.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_bizNumber" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>425a6779-c075-4905-b6e0-ec9fe8b5abfb</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[425a6779-c075-4905-b6e0-ec9fe8b5abfb].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ab428077-0001-4fec-88bd-9223d098e4a9</key>
+                    <parentUnit>
+                        <key name="name" value="425a6779-c075-4905-b6e0-ec9fe8b5abfb" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bizNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>e1ff951d-94b0-4c75-90a9-ec6298a9b0c4</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[e1ff951d-94b0-4c75-90a9-ec6298a9b0c4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>d588d13d-7a64-412f-86ff-47dc6fd50611</key>
+                    <parentUnit>
+                        <key name="name" value="e1ff951d-94b0-4c75-90a9-ec6298a9b0c4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_bizNumber" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.costType.name</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.costType.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b13aa471-07e1-4fbe-a340-0faae4d2b5a7</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.costType.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_costType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>b63953b6-f872-4f8e-a2e2-4b9eb52b9694</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[b63953b6-f872-4f8e-a2e2-4b9eb52b9694].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>9c7fb7dc-e1d1-4efa-84bf-985936955681</key>
+                    <parentUnit>
+                        <key name="name" value="b63953b6-f872-4f8e-a2e2-4b9eb52b9694" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="costType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>9ff3d14b-bef9-4e1b-9d02-2cd10fd18488</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[9ff3d14b-bef9-4e1b-9d02-2cd10fd18488].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0ed912fb-75a2-4f93-91ce-4e3de9f1aec3</key>
+                    <parentUnit>
+                        <key name="name" value="9ff3d14b-bef9-4e1b-9d02-2cd10fd18488" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_costType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.revId</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>e16c7609-1d79-40db-9f82-5be50ab1ccdc</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.revId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="revId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.planId</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.planId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>79d5e87f-9c78-4095-b0b9-21193b7c65cd</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.planId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="planId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.isRed</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isRed].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>a9f5345f-94fd-4d9f-ae66-d701345574f1</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.isRed" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isRed" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.relativeRevId</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.relativeRevId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>f0c8bf31-7f78-4705-9586-e36ae0f7461a</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.relativeRevId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="relativeRevId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.revObject.name</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revObject.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>fcd53995-f9e8-419e-a53f-a7848ff07bb1</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.revObject.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_revObject" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>16d5e2aa-9880-4771-a895-2e30c6ae41d8</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[16d5e2aa-9880-4771-a895-2e30c6ae41d8].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>7eeb7f0f-706a-423f-8bb8-d9daf8f5d354</key>
+                    <parentUnit>
+                        <key name="name" value="16d5e2aa-9880-4771-a895-2e30c6ae41d8" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="revObject" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>c3e80c85-58f6-4e6f-90cd-64cf68433a67</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[c3e80c85-58f6-4e6f-90cd-64cf68433a67].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ed27da72-9d2c-49c3-b04e-707c74292e8d</key>
+                    <parentUnit>
+                        <key name="name" value="c3e80c85-58f6-4e6f-90cd-64cf68433a67" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_revObject" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.sourceSys</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.sourceSys].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>91db5ada-c440-4d32-9f2a-20ea7cd9f1cf</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.sourceSys" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="sourceSys" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>InterNumber</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[InterNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>d7293b1e-cfc4-45e9-97b2-70587feb7e96</key>
+                    <parentUnit>
+                        <key name="name" value="InterNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="InterNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.verPeriod</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.verPeriod].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>921dc5e3-23d2-42da-835a-db1a5e747dc1</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.verPeriod" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="verPeriod" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.cloPeriod</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.cloPeriod].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>44ed50c6-39ab-41a3-be45-a486cb2ae908</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.cloPeriod" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="cloPeriod" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.payFund.name</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payFund.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>37abab53-49e4-4a6e-9bcb-fdbd82dd95b9</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.payFund.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_payFund" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>370de7b0-e9e9-476f-bfa2-a08bfb0e6417</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[370de7b0-e9e9-476f-bfa2-a08bfb0e6417].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>8249779f-0f71-4d29-9b8e-6fc7d9d5fdeb</key>
+                    <parentUnit>
+                        <key name="name" value="370de7b0-e9e9-476f-bfa2-a08bfb0e6417" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payFund" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>dc5b7a73-223a-4794-b757-b66ead3d7e18</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[dc5b7a73-223a-4794-b757-b66ead3d7e18].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>5bf39dc9-3d09-459d-97c2-410f4bd55df4</key>
+                    <parentUnit>
+                        <key name="name" value="dc5b7a73-223a-4794-b757-b66ead3d7e18" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_payFund" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.bankAccountName.bankSimpleName</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccountName.bankSimpleName].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>efd3a967-28ce-4837-ae9b-5f69737c24c8</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.bankAccountName.bankSimpleName" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_bankAccountName" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankSimpleName" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>ebc4f74b-70b6-4c38-80cb-437e2379d63f</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[ebc4f74b-70b6-4c38-80cb-437e2379d63f].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>2915f9c1-e510-49ad-a309-1ab8654ce125</key>
+                    <parentUnit>
+                        <key name="name" value="ebc4f74b-70b6-4c38-80cb-437e2379d63f" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankAccountName" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>57351955-2b45-499d-a7ec-bc8faf93ffc0</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[57351955-2b45-499d-a7ec-bc8faf93ffc0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>a8b38546-2f33-492f-97d5-508cbe18cfef</key>
+                    <parentUnit>
+                        <key name="name" value="57351955-2b45-499d-a7ec-bc8faf93ffc0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_bankAccountName" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.advId</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.advId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>f823a313-f004-487b-80b9-405c15541e8e</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.advId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="advId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>businessScenarios</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[businessScenarios].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>72f5f997-26cc-4b04-b36a-11e7461c91cf</key>
+                    <parentUnit>
+                        <key name="name" value="businessScenarios" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="businessScenarios" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.exportDate</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.exportDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>56c8c606-fd74-4e23-965b-814a47d295aa</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.exportDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="exportDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.startDate</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.startDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>9e9c9da0-8d58-48a5-9f31-bf312bcffbbe</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.startDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="startDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.isVerification</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isVerification].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7e2c5430-be58-4849-9de0-74fb8d557530</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.isVerification" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isVerification" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.company.name</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.company.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>34a69ea2-6830-4d36-a334-b81068a43791</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.company.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>fbe3f58c-f256-4b51-9f87-0654de866149</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[fbe3f58c-f256-4b51-9f87-0654de866149].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>54a72fea-a6f9-4fff-9aa1-8be296a6b77d</key>
+                    <parentUnit>
+                        <key name="name" value="fbe3f58c-f256-4b51-9f87-0654de866149" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="company" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>d2c1bbb2-b97c-449b-8d62-d365f9f4fada</name>
+            <userDefined>true</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[d2c1bbb2-b97c-449b-8d62-d365f9f4fada].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>61a65df2-bb38-4e55-9538-16b3a714d48e</key>
+                    <parentUnit>
+                        <key name="name" value="d2c1bbb2-b97c-449b-8d62-d365f9f4fada" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys_company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>entrys.noToVoucher</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.noToVoucher].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7a5c4bc2-1175-4d06-a5c5-64d1bb4aa871</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.noToVoucher" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="noToVoucher" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.status</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.status].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>40e5d0eb-5870-455b-b1d1-8c7e6c177cdf</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.status" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="status" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>logId</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[logId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>563a6194-2dc8-4e74-ac64-ba73e337e73b</key>
+                    <parentUnit>
+                        <key name="name" value="logId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="logId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>entrys.receDate</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.receDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b4d90449-0bc8-4116-b712-df1cc26e10b9</key>
+                    <parentUnit>
+                        <key name="name" value="entrys.receDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="receDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>errorMsg4Voucher</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[errorMsg4Voucher].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>70ff34b7-aeca-4312-81ac-58f16cab25ce</key>
+                    <parentUnit>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentManagement" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.custom.bills.app" />
+            <key name="name" value="PaymentManagementQuery" />
+        </query>
+    </defaultFilter>
+    <defaultSorters>
+        <querySorterItem>
+            <propertyName>number</propertyName>
+            <sortType>ASC</sortType>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <configured>false</configured>
+        </querySorterItem>
+        <querySorterItem>
+            <propertyName>entrys.seq</propertyName>
+            <sortType>ASC</sortType>
+            <userDefined>true</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+            <configured>false</configured>
+        </querySorterItem>
+    </defaultSorters>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].queryPK[QueryPK].description</description>
+        <keyProperties>
+            <queryField>
+                <key name="name" value="id" />
+            </queryField>
+            <queryField>
+                <key name="name" value="entrys.id" />
+            </queryField>
+        </keyProperties>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>NewJoin0</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentManagement" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="auditor" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit0" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit1" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin0" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin1</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentManagement" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="creator" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit2" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit3" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin2</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentManagement" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lastUpdateUser" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit5" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin2" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin3</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentManagement" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit7" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit6" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin3" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin4</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentManagement" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="handler" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit9" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit8" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin4" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>71a3314d-4549-4ffa-a00f-2d860a595db4</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_bizNumber" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>15fd37b8-44dd-44fc-bb54-5a4078106dab</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="425a6779-c075-4905-b6e0-ec9fe8b5abfb" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="e1ff951d-94b0-4c75-90a9-ec6298a9b0c4" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="71a3314d-4549-4ffa-a00f-2d860a595db4" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>a20e60b0-ae76-4428-8dac-1195dce24f79</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_costType" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>e5bfea9d-2887-4ea2-a821-a43c3d2fef39</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="b63953b6-f872-4f8e-a2e2-4b9eb52b9694" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="9ff3d14b-bef9-4e1b-9d02-2cd10fd18488" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="a20e60b0-ae76-4428-8dac-1195dce24f79" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>6edf6c97-7d3f-4d91-be86-bd81f09f8c8a</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_revObject" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>a279c3d2-5ab0-4f3c-ba74-5993747efbd0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="16d5e2aa-9880-4771-a895-2e30c6ae41d8" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="c3e80c85-58f6-4e6f-90cd-64cf68433a67" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="6edf6c97-7d3f-4d91-be86-bd81f09f8c8a" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>b304a3db-e8e9-4c06-a7d3-80831b72d060</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_payFund" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>e9f50252-1718-4bdf-bc71-cd87a00f4d7c</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="370de7b0-e9e9-476f-bfa2-a08bfb0e6417" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="dc5b7a73-223a-4794-b757-b66ead3d7e18" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="b304a3db-e8e9-4c06-a7d3-80831b72d060" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>c7f09e48-09d0-4989-a987-b1d1dd698b1c</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_bankAccountName" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>d03c5925-d0c0-4cdf-bc4d-74570e7f03c7</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="ebc4f74b-70b6-4c38-80cb-437e2379d63f" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="57351955-2b45-499d-a7ec-bc8faf93ffc0" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="c7f09e48-09d0-4989-a987-b1d1dd698b1c" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+        <join>
+            <name>d26ca8a6-7615-4b4c-a48a-3088a17013a3</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="entrys_company" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>5f3d22d3-a463-40cc-817e-6360f0a53054</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="fbe3f58c-f256-4b51-9f87-0654de866149" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="d2c1bbb2-b97c-449b-8d62-d365f9f4fada" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="d26ca8a6-7615-4b4c-a48a-3088a17013a3" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.bills.app" />
+                <key name="name" value="PaymentManagementQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="付款管理" />
+            <lang locale="zh_HK" value="付款管理" />
+            <lang locale="zh_TW" value="付款管理" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].defaultSorters.querySorterItemextendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="多分录基础单据模板" />
+            <lang locale="zh_CN" value="多分录基础单据模板" />
+            <lang locale="zh_TW" value="多分录基础单据模板" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="多分录基础单据查询" />
+            <lang locale="zh_HK" value="多分錄基礎單據查詢" />
+            <lang locale="zh_TW" value="多分錄基礎單據查詢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].extendedProperty.F7WindowTitle">
+            <lang locale="en_US" value="com.kingdee.eas.custom.bills.client.BillsResource.PaymentManagementQueryF7WindowTitle" />
+            <lang locale="zh_CN" value="com.kingdee.eas.custom.bills.client.BillsResource.PaymentManagementQueryF7WindowTitle" />
+            <lang locale="zh_TW" value="com.kingdee.eas.custom.bills.client.BillsResource.PaymentManagementQueryF7WindowTitle" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].extendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="付款管理" />
+            <lang locale="zh_CN" value="付款管理" />
+            <lang locale="zh_TW" value="付款管理" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[PaymentManagement].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[auditor].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[creator].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_bankAccountName].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_bizNumber].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_company].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_costType].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_payFund].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[entrys_revObject].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[handler].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].subObjects.subEntity[lastUpdateUser].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[16d5e2aa-9880-4771-a895-2e30c6ae41d8].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[370de7b0-e9e9-476f-bfa2-a08bfb0e6417].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[425a6779-c075-4905-b6e0-ec9fe8b5abfb].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[57351955-2b45-499d-a7ec-bc8faf93ffc0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[9ff3d14b-bef9-4e1b-9d02-2cd10fd18488].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit1].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit3].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit6].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit7].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit8].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[NewUnit9].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[b63953b6-f872-4f8e-a2e2-4b9eb52b9694].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[c3e80c85-58f6-4e6f-90cd-64cf68433a67].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[d2c1bbb2-b97c-449b-8d62-d365f9f4fada].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[dc5b7a73-223a-4794-b757-b66ead3d7e18].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[e1ff951d-94b0-4c75-90a9-ec6298a9b0c4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[ebc4f74b-70b6-4c38-80cb-437e2379d63f].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.propertyUnit[fbe3f58c-f256-4b51-9f87-0654de866149].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[Fivouchered].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否生成凭证" />
+            <lang locale="zh_HK" value="是否生成憑證" />
+            <lang locale="zh_TW" value="是否生成憑證" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[Fivouchered].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[Fivouchered].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[InterNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="网银编码" />
+            <lang locale="zh_HK" value="網銀編碼" />
+            <lang locale="zh_TW" value="網銀編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[InterNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[InterNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[auditor.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[auditor.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[bizDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务日期" />
+            <lang locale="zh_HK" value="業務日期" />
+            <lang locale="zh_TW" value="業務日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[bizDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[bizDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[businessScenarios].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务场景" />
+            <lang locale="zh_HK" value="業務場景" />
+            <lang locale="zh_TW" value="業務場景" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[businessScenarios].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[businessScenarios].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[createTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建时间" />
+            <lang locale="zh_HK" value="創建時間" />
+            <lang locale="zh_TW" value="創建時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[createTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[createTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[creator.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[creator.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[description].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="参考信息" />
+            <lang locale="zh_HK" value="參考信息" />
+            <lang locale="zh_TW" value="參考信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[description].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[description].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.advId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="预收单ID" />
+            <lang locale="zh_HK" value="預收單ID" />
+            <lang locale="zh_TW" value="預收單ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.advId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.advId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccountName.bankSimpleName].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="银行账户" />
+            <lang locale="zh_HK" value="銀行賬戶" />
+            <lang locale="zh_TW" value="銀行賬戶" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccountName.bankSimpleName].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccountName.bankSimpleName].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccountName.bankSimpleName].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccount].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="银行账户" />
+            <lang locale="zh_HK" value="銀行賬戶" />
+            <lang locale="zh_TW" value="銀行賬戶" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccount].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankAccount].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="银行日期" />
+            <lang locale="zh_HK" value="銀行日期" />
+            <lang locale="zh_TW" value="銀行日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bankDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bizNumber.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务编号" />
+            <lang locale="zh_HK" value="業務編號" />
+            <lang locale="zh_TW" value="業務編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bizNumber.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bizNumber.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.bizNumber.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.cloPeriod].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="关账期间" />
+            <lang locale="zh_HK" value="關賬期間" />
+            <lang locale="zh_TW" value="關賬期間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.cloPeriod].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.cloPeriod].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.company.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="公司" />
+            <lang locale="zh_HK" value="公司" />
+            <lang locale="zh_TW" value="公司" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.company.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.company.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.company.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.costType.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="款项类型" />
+            <lang locale="zh_HK" value="款項類型" />
+            <lang locale="zh_TW" value="款項類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.costType.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.costType.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.costType.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.eBankNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="网银编码" />
+            <lang locale="zh_HK" value="網銀編碼" />
+            <lang locale="zh_TW" value="網銀編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.eBankNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.eBankNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.exportDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="出表日" />
+            <lang locale="zh_HK" value="出表日" />
+            <lang locale="zh_TW" value="出表日" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.exportDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.exportDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isRed].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否红冲" />
+            <lang locale="zh_HK" value="是否紅沖" />
+            <lang locale="zh_TW" value="是否紅沖" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isRed].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isRed].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isVerification].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="已核销" />
+            <lang locale="zh_HK" value="已核銷" />
+            <lang locale="zh_TW" value="已核銷" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isVerification].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.isVerification].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.noToVoucher].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="无需生成凭证（抵扣、座扣）" />
+            <lang locale="zh_HK" value="無需生成憑證（抵扣、座扣）" />
+            <lang locale="zh_TW" value="無需生成憑證（抵扣、座扣）" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.noToVoucher].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.noToVoucher].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payAmount].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收付金额" />
+            <lang locale="zh_HK" value="收付金額" />
+            <lang locale="zh_TW" value="收付金額" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payAmount].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payAmount].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payFund.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="付款类型" />
+            <lang locale="zh_HK" value="付款類型" />
+            <lang locale="zh_TW" value="付款類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payFund.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payFund.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.payFund.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.planId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计划ID" />
+            <lang locale="zh_HK" value="計畫ID" />
+            <lang locale="zh_TW" value="計畫ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.planId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.planId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.recEbankNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收款网银编码" />
+            <lang locale="zh_HK" value="收款網銀編碼" />
+            <lang locale="zh_TW" value="收款網銀編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.recEbankNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.recEbankNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.receDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="接收日期" />
+            <lang locale="zh_HK" value="接收日期" />
+            <lang locale="zh_TW" value="接收日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.receDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.receDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.relativeRevId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="关联的收付款记录ID" />
+            <lang locale="zh_HK" value="關聯的收付款記錄ID" />
+            <lang locale="zh_TW" value="關聯的收付款記錄ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.relativeRevId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.relativeRevId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收款记录ID" />
+            <lang locale="zh_HK" value="收款記錄ID" />
+            <lang locale="zh_TW" value="收款記錄ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revObject.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="供应商" />
+            <lang locale="zh_HK" value="供應商" />
+            <lang locale="zh_TW" value="供應商" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revObject.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revObject.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.revObject.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.seq].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据分录序列号" />
+            <lang locale="zh_HK" value="單據分錄序列號" />
+            <lang locale="zh_TW" value="單據分錄序列號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.seq].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.seq].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.sourceSys].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="来源系统" />
+            <lang locale="zh_HK" value="來源系統" />
+            <lang locale="zh_TW" value="來源系統" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.sourceSys].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.sourceSys].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.startDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="起租日" />
+            <lang locale="zh_HK" value="起租日" />
+            <lang locale="zh_TW" value="起租日" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.startDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.startDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.status].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务合同状态" />
+            <lang locale="zh_HK" value="業務合同狀態" />
+            <lang locale="zh_TW" value="業務合同狀態" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.status].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.status].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.verPeriod].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核销期间" />
+            <lang locale="zh_HK" value="核銷期間" />
+            <lang locale="zh_TW" value="核銷期間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.verPeriod].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[entrys.verPeriod].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[errorMsg4Voucher].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="凭证信息" />
+            <lang locale="zh_HK" value="憑證信息" />
+            <lang locale="zh_TW" value="憑證信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[handler.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[handler.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="最后修改时间" />
+            <lang locale="zh_HK" value="最後修改時間" />
+            <lang locale="zh_TW" value="最後修改時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateUser.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[lastUpdateUser.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[logId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="日志ID" />
+            <lang locale="zh_HK" value="日誌ID" />
+            <lang locale="zh_TW" value="日誌ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[logId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[logId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据编号" />
+            <lang locale="zh_HK" value="單據編號" />
+            <lang locale="zh_TW" value="單據編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.bills.app.PaymentManagementQuery].units.queryField[number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</joinQuery>
+

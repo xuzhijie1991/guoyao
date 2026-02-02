@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<facade xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.commonutil.facade</package>
+    <name>DBUtilsFacade</name>
+    <alias>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].alias</alias>
+    <description>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].description</description>
+    <userDefined>false</userDefined>
+    <bosType>6AC85EE2</bosType>
+    <stereoType>false</stereoType>
+    <businessImplName>com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade</businessImplName>
+    <businessControllerName>com.kingdee.eas.custom.commonutil.facade.DBUtilsFacadeController</businessControllerName>
+    <accessLevel>public</accessLevel>
+    <subClassingMode>normal</subClassingMode>
+    <methods>
+        <method>
+            <name>executeSqlVoid</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].alias</alias>
+            <description>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].description</description>
+            <innerID>643b77b1-5d17-4f69-8d1f-9ebbff46acf2</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType />
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>executeSql</name>
+                    <alias>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].parameters.parameter[executeSql].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].parameters.parameter[executeSql].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>executeQuery</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].alias</alias>
+            <description>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].description</description>
+            <innerID>2b49b097-7b01-4f24-9742-0fb9ce2398f2</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType>com.kingdee.jdbc.rowset.IRowSet</returnValueType>
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>executeSql</name>
+                    <alias>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].parameters.parameter[executeSql].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].parameters.parameter[executeSql].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+    </methods>
+    <resource>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="数据库后台工具" />
+            <lang locale="zh_HK" value="資料庫後臺工具" />
+            <lang locale="zh_TW" value="資料庫後臺工具" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="执行查询" />
+            <lang locale="zh_HK" value="執行查詢" />
+            <lang locale="zh_TW" value="執行查詢" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="[description][%description][invokedemo][%invokedemo][returndesc]查询结果[%returndesc]" />
+            <lang locale="zh_HK" value="[description][%description][invokedemo][%invokedemo][returndesc]查詢結果[%returndesc]" />
+            <lang locale="zh_TW" value="[description][%description][invokedemo][%invokedemo][returndesc]查詢結果[%returndesc]" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].parameters.parameter[executeSql].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="执行SQL" />
+            <lang locale="zh_HK" value="執行SQL" />
+            <lang locale="zh_TW" value="執行SQL" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeQuery].parameters.parameter[executeSql].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="执行sql" />
+            <lang locale="zh_HK" value="執行sql" />
+            <lang locale="zh_TW" value="執行sql" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].parameters.parameter[executeSql].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="执行SQL" />
+            <lang locale="zh_HK" value="執行SQL" />
+            <lang locale="zh_TW" value="執行SQL" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.commonutil.facade.DBUtilsFacade].methods.method[executeSqlVoid].parameters.parameter[executeSql].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+    </resource>
+</facade>
+

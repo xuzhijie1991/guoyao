@@ -1,0 +1,1165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleSet xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.budgetmanaement.reporttable.app</package>
+    <name>InterestBAReportTableRuleSet</name>
+    <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].alias</alias>
+    <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].description</description>
+    <userDefined>true</userDefined>
+    <expressions>
+        <groupExpression>
+            <id>7d259a10-e423-4309-b34a-1d0f19ca2112</id>
+            <parentID />
+            <source>company=contractNumber.company.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>fad462a9-41e6-4694-a4b1-db9534157fd7</id>
+            <parentID>7d259a10-e423-4309-b34a-1d0f19ca2112</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>b93b13b0-22ff-4a9c-806d-79126e99b959</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>b93b13b0-22ff-4a9c-806d-79126e99b959</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtcompany</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>4b7f892d-6086-49ba-85f7-9cf008473f49</id>
+            <parentID>7d259a10-e423-4309-b34a-1d0f19ca2112</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>e0563fe8-b024-488b-afde-873617bb5f0e</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>f986819f-a236-415f-94d9-495f57b4044d</id>
+                        <expressionID>e40a5315-2148-4b14-ba0a-adc6ce4cf857</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>dff63e31-a39a-4652-b7b0-9f76f2d1fd50</id>
+                        <expressionID>e171073a-fff1-4004-a7f6-22c5401777c8</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>e0563fe8-b024-488b-afde-873617bb5f0e</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>e40a5315-2148-4b14-ba0a-adc6ce4cf857</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>8ae6f97b-c7a4-4404-9fb8-cbec95b54166</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>8ae6f97b-c7a4-4404-9fb8-cbec95b54166</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>e171073a-fff1-4004-a7f6-22c5401777c8</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>company.name</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>426db166-07bc-456d-86f4-8fae3a6ad55c</id>
+            <parentID />
+            <source>dep=contractNumber.depart.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>40d4aa96-0c02-49bb-be0a-69a7b8c636c1</id>
+            <parentID>426db166-07bc-456d-86f4-8fae3a6ad55c</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>05901577-af76-4fad-8230-70fe703f7c4f</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>05901577-af76-4fad-8230-70fe703f7c4f</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtdep</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>1a5c42eb-4690-4ca5-a00e-4654b778006d</id>
+            <parentID>426db166-07bc-456d-86f4-8fae3a6ad55c</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>218d663b-88be-4709-a143-1337d60bb9a9</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>f2484873-9986-4de9-bdec-06c2faeaec64</id>
+                        <expressionID>2c9163cb-31bc-44ef-9043-200e2d0c05db</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>f921ddaa-78a6-414e-8b84-0382eb58e82b</id>
+                        <expressionID>5c1fc8b6-9b9f-4f8c-8f3e-bd0c0c3b74ed</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>218d663b-88be-4709-a143-1337d60bb9a9</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>2c9163cb-31bc-44ef-9043-200e2d0c05db</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>7ff1f53f-c09f-417a-b17f-bbf9d8d1e3e7</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>7ff1f53f-c09f-417a-b17f-bbf9d8d1e3e7</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>5c1fc8b6-9b9f-4f8c-8f3e-bd0c0c3b74ed</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>depart.name</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>1df2663d-4a85-48f5-9341-71c291664cba</id>
+            <parentID />
+            <source>tenant=contractNumber.tenant.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>77aaf0e2-a285-4eab-ad2c-f78f5c51cc70</id>
+            <parentID>1df2663d-4a85-48f5-9341-71c291664cba</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>f624c0ad-3277-4c41-b05d-04ffe8cfee02</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>f624c0ad-3277-4c41-b05d-04ffe8cfee02</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txttenant</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>0d180f80-b18e-4aa6-8404-2ad27e7bd1f1</id>
+            <parentID>1df2663d-4a85-48f5-9341-71c291664cba</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>f33e9c68-d443-4e77-871a-c3e8e68cd3aa</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>53ad020b-4c51-4e85-ad8e-623f401131c7</id>
+                        <expressionID>4bfbe92a-a82f-4e0d-be0b-e5331e83f76e</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>762c02b3-d3fa-45c5-995d-7a538b4e44f6</id>
+                        <expressionID>558f427f-2072-4809-86b3-3fab2bc81c81</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>f33e9c68-d443-4e77-871a-c3e8e68cd3aa</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>4bfbe92a-a82f-4e0d-be0b-e5331e83f76e</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>5a84e5ed-a1d4-4489-8ac8-6e7dc8c3ac43</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>5a84e5ed-a1d4-4489-8ac8-6e7dc8c3ac43</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>558f427f-2072-4809-86b3-3fab2bc81c81</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>tenant.name</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>19ba3b5d-7bdf-4a89-a333-9ffc1d56fe63</id>
+            <parentID />
+            <source>tenantBizType=contractNumber.tenBizType.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>a8e6f5fc-2bb6-4640-90ac-879307c31c9c</id>
+            <parentID>19ba3b5d-7bdf-4a89-a333-9ffc1d56fe63</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>bd1728b1-fccb-4bee-8e55-9ba075e1c96d</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>bd1728b1-fccb-4bee-8e55-9ba075e1c96d</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txttenantBizType</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>5dc85239-ffd4-4490-ab06-4a1db4be0246</id>
+            <parentID>19ba3b5d-7bdf-4a89-a333-9ffc1d56fe63</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>1801cdd7-505b-4ecc-8ca6-5e74043e0deb</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>a7d15116-ea23-46a9-880c-0a14b6c57572</id>
+                        <expressionID>036d2b2c-6fc1-411c-b325-4d94cc40c864</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>1b6c73a7-ce8f-492f-8ac6-c1896c3d8e6c</id>
+                        <expressionID>0f9f98d8-1679-4eb7-982f-a8f174b227ce</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>1801cdd7-505b-4ecc-8ca6-5e74043e0deb</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>036d2b2c-6fc1-411c-b325-4d94cc40c864</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>e27f1f7d-27c7-4812-97f8-2af6ec7218cd</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>e27f1f7d-27c7-4812-97f8-2af6ec7218cd</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>0f9f98d8-1679-4eb7-982f-a8f174b227ce</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>tenBizType.name</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>a663e093-de32-4fd8-8d1a-f09a5d3615b4</id>
+            <parentID />
+            <source>version=contractNumber.version</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>097a00da-9b13-4a1a-98e1-e919500107c5</id>
+            <parentID>a663e093-de32-4fd8-8d1a-f09a5d3615b4</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>BigDecimal</valueType>
+            <value />
+            <property>
+                <ownerID>eb42bffb-fbc6-4680-b475-f99204bb76b8</ownerID>
+                <name>value</name>
+                <type>java.lang.Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>eb42bffb-fbc6-4680-b475-f99204bb76b8</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtversion</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d4d7315b-a498-4b6b-abad-5760608a9209</id>
+            <parentID>a663e093-de32-4fd8-8d1a-f09a5d3615b4</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>BigDecimal</valueType>
+            <value />
+            <method>
+                <ownerID>f34eb271-129e-43f3-ab11-e009590e9861</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>3ce115fb-8372-4ae8-98db-adbf5c2ca558</id>
+                        <expressionID>76a18c04-a4cd-4106-9e5b-b102262670a4</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>442bb5a6-c503-46c7-9ed7-032db1e010b7</id>
+                        <expressionID>d3a374f1-c0f0-4107-9801-2bcd647f5b2a</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>f34eb271-129e-43f3-ab11-e009590e9861</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>76a18c04-a4cd-4106-9e5b-b102262670a4</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>1f05cc43-b77d-4903-9c27-c80bcfd1195a</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>1f05cc43-b77d-4903-9c27-c80bcfd1195a</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d3a374f1-c0f0-4107-9801-2bcd647f5b2a</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>version</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>f51d70c8-fbb5-4890-bab1-dc36a7ff9676</id>
+            <parentID />
+            <source>industryLevel1=contractNumber.industryG1</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>eb41586f-6a31-4514-abe0-fcd8605756c3</id>
+            <parentID>f51d70c8-fbb5-4890-bab1-dc36a7ff9676</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>4545cbb5-94d2-465f-9376-96d968ae8dfb</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>4545cbb5-94d2-465f-9376-96d968ae8dfb</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtindustryLevel1</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>c99fad69-136a-4d98-8b36-b64813323954</id>
+            <parentID>f51d70c8-fbb5-4890-bab1-dc36a7ff9676</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>6b361723-2bf2-4f66-9b74-4f119052a5fb</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>d107d155-8760-4646-9685-99d6c52c0d5e</id>
+                        <expressionID>55313faf-9607-46f7-b8c9-04e79a6a94f5</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>400db71c-639b-497e-a80c-acbfbab6a426</id>
+                        <expressionID>8b2eb6d6-d207-42d6-9c79-3cf51c459802</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>6b361723-2bf2-4f66-9b74-4f119052a5fb</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>55313faf-9607-46f7-b8c9-04e79a6a94f5</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>8f25fc88-082b-42ff-8b91-5ece6a222171</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>8f25fc88-082b-42ff-8b91-5ece6a222171</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>8b2eb6d6-d207-42d6-9c79-3cf51c459802</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>industryG1</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>f8d0da61-a994-4720-b717-ed9c6c3695d5</id>
+            <parentID />
+            <source>industryLevel2=contractNumber.industryG2</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>c6424f72-fda9-4ab4-affb-650478ea4341</id>
+            <parentID>f8d0da61-a994-4720-b717-ed9c6c3695d5</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>535eab3f-b3a9-4006-b155-734bd8d41d15</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>535eab3f-b3a9-4006-b155-734bd8d41d15</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtindustryLevel2</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>7a599ccb-c264-44e8-b87c-5cc1c4d213fb</id>
+            <parentID>f8d0da61-a994-4720-b717-ed9c6c3695d5</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>228ab532-46bc-4411-85c9-df3fd005f07a</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>f8562afb-ef16-4b05-9bdb-bb1c481aeaa0</id>
+                        <expressionID>2834e47e-471e-4ba7-bfa7-e965a60cab42</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>60156a17-4651-4b3f-8007-a24eaf280337</id>
+                        <expressionID>f4a93c3e-827c-4ca1-9abf-97a801dd812f</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>228ab532-46bc-4411-85c9-df3fd005f07a</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>2834e47e-471e-4ba7-bfa7-e965a60cab42</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>fb11266d-0f47-473a-8443-8d087f89bf69</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>fb11266d-0f47-473a-8443-8d087f89bf69</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>f4a93c3e-827c-4ca1-9abf-97a801dd812f</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>industryG2</value>
+        </simpleExpression>
+        <groupExpression>
+            <id>5a25045e-6c22-4af1-a37f-d63c47de2369</id>
+            <parentID />
+            <source>industryLevel3=contractNumber.industryG3</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>d71bb4a8-f6e2-4efe-9408-d867216f75b4</id>
+            <parentID>5a25045e-6c22-4af1-a37f-d63c47de2369</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>a30c4e2e-625d-403c-a0eb-4174688b6cd6</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>a30c4e2e-625d-403c-a0eb-4174688b6cd6</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtindustryLevel3</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>8ea51f13-55ab-48d5-85ce-099d8f03c78f</id>
+            <parentID>5a25045e-6c22-4af1-a37f-d63c47de2369</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>ead2b0e8-e0b2-4577-9d0e-bebc04ae3d9a</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>8499ab6a-899c-4003-92f2-486881956d48</id>
+                        <expressionID>46f6a11d-2f36-4b1b-a860-aef39637c93e</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>87c0650f-b9c0-46cf-bf0b-1ac03c3c25ec</id>
+                        <expressionID>f811833d-448a-415c-9e46-a31eb901109a</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>ead2b0e8-e0b2-4577-9d0e-bebc04ae3d9a</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>46f6a11d-2f36-4b1b-a860-aef39637c93e</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>32fb96fa-caff-42d0-b89f-92f566da2b7e</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>32fb96fa-caff-42d0-b89f-92f566da2b7e</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNumber</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>f811833d-448a-415c-9e46-a31eb901109a</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>industryG3</value>
+        </simpleExpression>
+    </expressions>
+    <actions>
+        <action>
+            <id>028f4f7f-a482-40a0-9c56-7fef06822ea5</id>
+            <name>InterestBAReportTable_company_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_company_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_company_ActionInfo].description</description>
+            <expressionID>7d259a10-e423-4309-b34a-1d0f19ca2112</expressionID>
+        </action>
+        <action>
+            <id>5424a374-8422-46c2-b5fd-b98dc0d08e42</id>
+            <name>InterestBAReportTable_dep_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_dep_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_dep_ActionInfo].description</description>
+            <expressionID>426db166-07bc-456d-86f4-8fae3a6ad55c</expressionID>
+        </action>
+        <action>
+            <id>620cee0b-0e9e-4100-a33e-334a8298e740</id>
+            <name>InterestBAReportTable_tenant_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenant_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenant_ActionInfo].description</description>
+            <expressionID>1df2663d-4a85-48f5-9341-71c291664cba</expressionID>
+        </action>
+        <action>
+            <id>947e1b66-4efe-4923-a293-064886790166</id>
+            <name>InterestBAReportTable_tenantBizType_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenantBizType_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenantBizType_ActionInfo].description</description>
+            <expressionID>19ba3b5d-7bdf-4a89-a333-9ffc1d56fe63</expressionID>
+        </action>
+        <action>
+            <id>b9ec08ef-4a1f-43c4-b5ba-8a69c37687ee</id>
+            <name>InterestBAReportTable_version_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_version_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_version_ActionInfo].description</description>
+            <expressionID>a663e093-de32-4fd8-8d1a-f09a5d3615b4</expressionID>
+        </action>
+        <action>
+            <id>7c8361ab-288a-4ec7-b951-e64c5f7e395a</id>
+            <name>InterestBAReportTable_industryLevel1_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel1_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel1_ActionInfo].description</description>
+            <expressionID>f51d70c8-fbb5-4890-bab1-dc36a7ff9676</expressionID>
+        </action>
+        <action>
+            <id>350b3693-21d9-41d5-8ce4-85b02976d237</id>
+            <name>InterestBAReportTable_industryLevel2_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel2_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel2_ActionInfo].description</description>
+            <expressionID>f8d0da61-a994-4720-b717-ed9c6c3695d5</expressionID>
+        </action>
+        <action>
+            <id>fa97c064-810f-4d5c-87ac-c403d2ffb567</id>
+            <name>InterestBAReportTable_industryLevel3_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel3_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel3_ActionInfo].description</description>
+            <expressionID>5a25045e-6c22-4af1-a37f-d63c47de2369</expressionID>
+        </action>
+    </actions>
+    <rules>
+        <conditionRule>
+            <name>InterestBAReportTable_company_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="028f4f7f-a482-40a0-9c56-7fef06822ea5" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_dep_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="5424a374-8422-46c2-b5fd-b98dc0d08e42" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_tenant_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="620cee0b-0e9e-4100-a33e-334a8298e740" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_tenantBizType_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="947e1b66-4efe-4923-a293-064886790166" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_version_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="b9ec08ef-4a1f-43c4-b5ba-8a69c37687ee" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_industryLevel1_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="7c8361ab-288a-4ec7-b951-e64c5f7e395a" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_industryLevel2_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="350b3693-21d9-41d5-8ce4-85b02976d237" />
+                </action>
+            </actions>
+        </conditionRule>
+        <conditionRule>
+            <name>InterestBAReportTable_industryLevel3_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="fa97c064-810f-4d5c-87ac-c403d2ffb567" />
+                </action>
+            </actions>
+        </conditionRule>
+    </rules>
+    <resource>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_company_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_company" />
+            <lang locale="zh_HK" value="攜帶字段屬性_company" />
+            <lang locale="zh_TW" value="攜帶字段屬性_company" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_company_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_dep_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_depart" />
+            <lang locale="zh_HK" value="攜帶字段屬性_depart" />
+            <lang locale="zh_TW" value="攜帶字段屬性_depart" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_dep_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel1_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG1" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG1" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG1" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel1_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel2_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG2" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG2" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG2" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel2_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel3_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG3" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG3" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG3" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_industryLevel3_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenantBizType_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_tenBizType" />
+            <lang locale="zh_HK" value="攜帶字段屬性_tenBizType" />
+            <lang locale="zh_TW" value="攜帶字段屬性_tenBizType" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenantBizType_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenant_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_tenant" />
+            <lang locale="zh_HK" value="攜帶字段屬性_tenant" />
+            <lang locale="zh_TW" value="攜帶字段屬性_tenant" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_tenant_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_version_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_version" />
+            <lang locale="zh_HK" value="攜帶字段屬性_version" />
+            <lang locale="zh_TW" value="攜帶字段屬性_version" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].actions.action[InterestBAReportTable_version_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_company" />
+            <lang locale="zh_HK" value="攜帶字段屬性_company" />
+            <lang locale="zh_TW" value="攜帶字段屬性_company" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_company_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_depart" />
+            <lang locale="zh_HK" value="攜帶字段屬性_depart" />
+            <lang locale="zh_TW" value="攜帶字段屬性_depart" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_dep_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG1" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG1" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG1" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel1_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG2" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG2" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG2" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel2_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_industryG3" />
+            <lang locale="zh_HK" value="攜帶字段屬性_industryG3" />
+            <lang locale="zh_TW" value="攜帶字段屬性_industryG3" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_industryLevel3_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_tenBizType" />
+            <lang locale="zh_HK" value="攜帶字段屬性_tenBizType" />
+            <lang locale="zh_TW" value="攜帶字段屬性_tenBizType" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenantBizType_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_tenant" />
+            <lang locale="zh_HK" value="攜帶字段屬性_tenant" />
+            <lang locale="zh_TW" value="攜帶字段屬性_tenant" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_tenant_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_version" />
+            <lang locale="zh_HK" value="攜帶字段屬性_version" />
+            <lang locale="zh_TW" value="攜帶字段屬性_version" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNumber" />
+            <lang locale="zh_CN" value="contractNumber" />
+            <lang locale="zh_TW" value="contractNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.budgetmanaement.reporttable.app.InterestBAReportTableRuleSet].rules.conditionRule[InterestBAReportTable_version_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</ruleSet>
+

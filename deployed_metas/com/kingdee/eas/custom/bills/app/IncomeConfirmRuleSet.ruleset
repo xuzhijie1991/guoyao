@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleSet xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.bills.app</package>
+    <name>IncomeConfirmRuleSet</name>
+    <alias>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].alias</alias>
+    <description>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].description</description>
+    <userDefined>true</userDefined>
+    <expressions>
+        <groupExpression>
+            <id>99e9f214-ad8a-4a72-b418-51a462b1da34</id>
+            <parentID />
+            <source>entrys.projectId=entrys.bizNumber.project.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>5d3b25da-102a-4d1b-b1f9-c122546f9b18</id>
+            <parentID>99e9f214-ad8a-4a72-b418-51a462b1da34</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>b743b130-af70-41e4-bb22-5c8943c8b0bd</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>b743b130-af70-41e4-bb22-5c8943c8b0bd</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>kdtEntrys.getCell(rowIndex,"projectId")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>0a17d536-cd62-4c33-b7fc-71db812fd525</id>
+            <parentID>99e9f214-ad8a-4a72-b418-51a462b1da34</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>fc08a6af-5bf4-43a6-9f87-3744dc216ce6</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>1ec9b3e8-36f9-46f9-8900-8ee8f4030953</id>
+                        <expressionID>23b875ff-a9a2-42b3-930d-2893401fc665</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>42dfcb7d-b837-4f2d-a6fe-6ab4a97f4be7</id>
+                        <expressionID>8ef0534e-dc6c-4cba-9168-edf3d5f382ce</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>fc08a6af-5bf4-43a6-9f87-3744dc216ce6</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>23b875ff-a9a2-42b3-930d-2893401fc665</id>
+            <parentID />
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>Object</valueType>
+            <value />
+            <property>
+                <ownerID>c92f8b2a-8332-4f50-91f3-74654353ce09</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>c92f8b2a-8332-4f50-91f3-74654353ce09</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)kdtEntrys.getCell(rowIndex,"bizNumber")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>8ef0534e-dc6c-4cba-9168-edf3d5f382ce</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>project.name</value>
+        </simpleExpression>
+    </expressions>
+    <actions>
+        <action>
+            <id>b3bec9e8-494e-4fa7-a8d2-9ee211e14ea9</id>
+            <name>entrys_projectId_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].actions.action[entrys_projectId_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].actions.action[entrys_projectId_ActionInfo].description</description>
+            <expressionID>99e9f214-ad8a-4a72-b418-51a462b1da34</expressionID>
+        </action>
+    </actions>
+    <rules>
+        <conditionRule>
+            <name>entrys_projectId_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="b3bec9e8-494e-4fa7-a8d2-9ee211e14ea9" />
+                </action>
+            </actions>
+        </conditionRule>
+    </rules>
+    <resource>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].actions.action[entrys_projectId_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_project" />
+            <lang locale="zh_HK" value="攜帶字段屬性_project" />
+            <lang locale="zh_TW" value="攜帶字段屬性_project" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].actions.action[entrys_projectId_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_project" />
+            <lang locale="zh_HK" value="攜帶字段屬性_project" />
+            <lang locale="zh_TW" value="攜帶字段屬性_project" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="bizNumber" />
+            <lang locale="zh_CN" value="bizNumber" />
+            <lang locale="zh_TW" value="bizNumber" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.bills.app.IncomeConfirmRuleSet].rules.conditionRule[entrys_projectId_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</ruleSet>
+

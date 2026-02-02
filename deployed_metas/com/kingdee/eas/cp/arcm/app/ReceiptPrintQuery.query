@@ -1,0 +1,1013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.cp.arcm.app</package>
+    <name>ReceiptPrintQuery</name>
+    <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].description</description>
+    <userDefined>false</userDefined>
+    <reportDataSource />
+    <bizUnitPK />
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>Receipt</name>
+            <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[Receipt].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="Receipt" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entry</name>
+            <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[Entry].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptEntry" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>receiveUnit</name>
+            <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[receiveUnit].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="Confidential" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>signer</name>
+            <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[signer].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.person.app" />
+                <key name="name" value="Person" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>dispatchUnit</name>
+            <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[dispatchUnit].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="AdminOrgUnit" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>b997d595-d308-4ddc-8690-490533da5871</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[b997d595-d308-4ddc-8690-490533da5871].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0a133cdf-78de-44b3-a780-d8f928d1a3dc</key>
+                    <parentUnit>
+                        <key name="name" value="b997d595-d308-4ddc-8690-490533da5871" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>e8deb24b-490c-4ee0-bd65-7ee1c1abc639</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[e8deb24b-490c-4ee0-bd65-7ee1c1abc639].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>f6961e13-4b24-4a00-ac63-5dd72e2cf964</key>
+                    <parentUnit>
+                        <key name="name" value="e8deb24b-490c-4ee0-bd65-7ee1c1abc639" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="parent" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>03d556ce-e0f4-4556-819c-c6d8e2a22d56</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[03d556ce-e0f4-4556-819c-c6d8e2a22d56].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ab9254d1-8642-45a1-b288-a4708c0d3454</key>
+                    <parentUnit>
+                        <key name="name" value="03d556ce-e0f4-4556-819c-c6d8e2a22d56" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="receiveUnit" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>80afd987-dac1-4c9d-a90b-db84b468a7cd</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[80afd987-dac1-4c9d-a90b-db84b468a7cd].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>448bf583-74dc-4f52-885e-84a508d4dfb4</key>
+                    <parentUnit>
+                        <key name="name" value="80afd987-dac1-4c9d-a90b-db84b468a7cd" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="receiveUnit" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>76dd048f-58d7-4dcb-9fd2-1ad86f960401</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[76dd048f-58d7-4dcb-9fd2-1ad86f960401].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>26326bb5-1d55-4ed2-968e-5a1877c12600</key>
+                    <parentUnit>
+                        <key name="name" value="76dd048f-58d7-4dcb-9fd2-1ad86f960401" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="signer" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>95695a04-838d-4a67-9439-795def8e4c58</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[95695a04-838d-4a67-9439-795def8e4c58].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>411ef772-0928-4cbc-a5fc-edbabf776622</key>
+                    <parentUnit>
+                        <key name="name" value="95695a04-838d-4a67-9439-795def8e4c58" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="signer" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>46b5948d-ca7c-4762-9eab-a8a1ad40236b</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[46b5948d-ca7c-4762-9eab-a8a1ad40236b].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>63ea54c6-a1d3-4a4d-a92c-6a256e70974f</key>
+                    <parentUnit>
+                        <key name="name" value="46b5948d-ca7c-4762-9eab-a8a1ad40236b" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="dispatchUnit" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>1bfdff97-0c3d-49c6-8ef1-ec4633afd83c</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[1bfdff97-0c3d-49c6-8ef1-ec4633afd83c].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>1425dc48-fd57-43c4-ae51-87a9c731a4a1</key>
+                    <parentUnit>
+                        <key name="name" value="1bfdff97-0c3d-49c6-8ef1-ec4633afd83c" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="dispatchUnit" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>code</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[code].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ea41c02a-ed55-439a-b13c-73b57f130cea</key>
+                    <parentUnit>
+                        <key name="name" value="code" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="code" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>title</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[title].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b065b8b8-e43f-41de-bac5-df097741e29a</key>
+                    <parentUnit>
+                        <key name="name" value="title" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="title" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>dispatchDate</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[dispatchDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>6eb23c1c-3015-46a4-a450-375f19775032</key>
+                    <parentUnit>
+                        <key name="name" value="dispatchDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="dispatchDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.type</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.type].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>d07404c2-c62e-4ea0-94c5-01238e598b0d</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.type" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="type" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.signDate</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.signDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>3aa5665c-27a7-4e43-a7ca-8e78f3d93290</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.signDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="signDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.isSign</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.isSign].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>4f15b83a-c6ed-424a-99af-0a242242f160</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.isSign" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isSign" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.receiveUnit.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.receiveUnit.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>435c6cab-9d5a-4af6-8986-7abb1f9f6eba</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.receiveUnit.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="receiveUnit" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>60f435a5-a803-4948-91f9-28747d693d2d</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>dispatchUnit.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[dispatchUnit.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>8a71358e-eba2-4882-a94d-ca1e4997e81e</key>
+                    <parentUnit>
+                        <key name="name" value="dispatchUnit.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="dispatchUnit" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.seq</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.seq].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>41e60304-178d-4d4c-bc3c-fc7e6907b486</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.seq" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="seq" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.signer.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.signer.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>aaf64340-c55b-4504-8e39-b20aa57c149d</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.signer.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="signer" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.isSignCN</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.isSignCN].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>9c5c1efa-e716-4123-ba0d-d7ed5df19b05</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.isSignCN" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Receipt" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+            <key name="name" value="ReceiptPrintQuery" />
+        </query>
+    </defaultFilter>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].queryPK[QueryPK].description</description>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>fca26019-f510-4cc1-b568-01bf5b6ea8d5</name>
+            <formulaString>#0</formulaString>
+            <type>RIGHT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Receipt" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entry" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>93fbf326-67bc-47be-b682-c3eb8ec6b252</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="b997d595-d308-4ddc-8690-490533da5871" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="e8deb24b-490c-4ee0-bd65-7ee1c1abc639" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="fca26019-f510-4cc1-b568-01bf5b6ea8d5" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </join>
+        <join>
+            <name>d0f912f2-1370-4ae8-b440-a82df299aaad</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entry" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="receiveUnit" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>808655aa-796b-44b2-a8b1-892802bf5890</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="03d556ce-e0f4-4556-819c-c6d8e2a22d56" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="80afd987-dac1-4c9d-a90b-db84b468a7cd" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="d0f912f2-1370-4ae8-b440-a82df299aaad" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </join>
+        <join>
+            <name>bd7b9f33-0d9c-4039-beda-a56c21ab9160</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entry" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="signer" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>1e2be544-80b7-4984-83fa-0b2e4fdb9dbb</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="76dd048f-58d7-4dcb-9fd2-1ad86f960401" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="95695a04-838d-4a67-9439-795def8e4c58" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="bd7b9f33-0d9c-4039-beda-a56c21ab9160" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </join>
+        <join>
+            <name>d6b63b3c-a022-47ac-9a89-42a788c9438b</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Receipt" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="dispatchUnit" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>84e8c8e2-eba0-4054-9f54-c2f9d0ec360d</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="46b5948d-ca7c-4762-9eab-a8a1ad40236b" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="1bfdff97-0c3d-49c6-8ef1-ec4633afd83c" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="d6b63b3c-a022-47ac-9a89-42a788c9438b" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.cp.arcm.app" />
+                <key name="name" value="ReceiptPrintQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="ReceiptPrintQuery" />
+            <lang locale="zh_HK" value="ReceiptPrintQuery" />
+            <lang locale="zh_TW" value="ReceiptPrintQuery" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[Entry].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[Receipt].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[dispatchUnit].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[receiveUnit].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].subObjects.subEntity[signer].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[03d556ce-e0f4-4556-819c-c6d8e2a22d56].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[1bfdff97-0c3d-49c6-8ef1-ec4633afd83c].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[46b5948d-ca7c-4762-9eab-a8a1ad40236b].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[76dd048f-58d7-4dcb-9fd2-1ad86f960401].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[80afd987-dac1-4c9d-a90b-db84b468a7cd].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[95695a04-838d-4a67-9439-795def8e4c58].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[b997d595-d308-4ddc-8690-490533da5871].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.propertyUnit[e8deb24b-490c-4ee0-bd65-7ee1c1abc639].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.isSignCN].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="Entry.isSignCN" />
+            <lang locale="zh_HK" value="Entry.isSignCN" />
+            <lang locale="zh_TW" value="Entry.isSignCN" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.isSign].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否签收" />
+            <lang locale="zh_HK" value="是否簽收" />
+            <lang locale="zh_TW" value="是否簽收" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.receiveUnit.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="名称" />
+            <lang locale="zh_HK" value="名稱" />
+            <lang locale="zh_TW" value="名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.seq].displayName">
+            <lang locale="en_US" value="sequence" />
+            <lang locale="zh_CN" value="单据分录序列号" />
+            <lang locale="zh_HK" value="單據分錄序列號" />
+            <lang locale="zh_TW" value="單據分錄序列號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.signDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="签收日期" />
+            <lang locale="zh_HK" value="簽收日期" />
+            <lang locale="zh_TW" value="簽收日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.signer.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="名称" />
+            <lang locale="zh_HK" value="名稱" />
+            <lang locale="zh_TW" value="名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[Entry.type].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="公文发送类型" />
+            <lang locale="zh_HK" value="公文發送類型" />
+            <lang locale="zh_TW" value="公文發送類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[code].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="发文编号" />
+            <lang locale="zh_HK" value="發文編號" />
+            <lang locale="zh_TW" value="發文編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[dispatchDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="签发日期" />
+            <lang locale="zh_HK" value="簽發日期" />
+            <lang locale="zh_TW" value="簽發日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[dispatchUnit.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="名称" />
+            <lang locale="zh_HK" value="名稱" />
+            <lang locale="zh_TW" value="名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="ID" />
+            <lang locale="zh_HK" value="ID" />
+            <lang locale="zh_TW" value="ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.cp.arcm.app.ReceiptPrintQuery].units.queryField[title].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="文件标题" />
+            <lang locale="zh_HK" value="文件標題" />
+            <lang locale="zh_TW" value="文件標題" />
+        </rs>
+    </resource>
+</joinQuery>
+

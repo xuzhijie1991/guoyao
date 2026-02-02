@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleSet xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.ebd.basedata.app</package>
+    <name>ExpenseTypeAccountMappingRuleSet</name>
+    <alias>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].alias</alias>
+    <description>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].description</description>
+    <userDefined>true</userDefined>
+    <expressions>
+        <groupExpression>
+            <id>91e47f30-47fb-4ebd-8306-576c7a06359b</id>
+            <parentID />
+            <source>Entry.expenseTypeName=Entry.expenseType.name</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>3f37c7ce-601f-4c43-9181-e925c1d9d0d9</id>
+            <parentID>91e47f30-47fb-4ebd-8306-576c7a06359b</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>1d98cb1f-f0db-4df5-829d-d0fad3d55b50</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>1d98cb1f-f0db-4df5-829d-d0fad3d55b50</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>kdtEntry.getCell(rowIndex,"expenseTypeName")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>d3267c43-cecc-43f3-86d7-c71d1a24f877</id>
+            <parentID>91e47f30-47fb-4ebd-8306-576c7a06359b</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>b2ebe12c-e2ec-4761-aafc-12bef14abffb</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>c497f77e-37cd-46b0-b9d9-8afb55b70e35</id>
+                        <expressionID>747d028d-407d-4265-a48c-ab4ab503a869</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>40d41623-8623-43a3-895e-9019299e361f</id>
+                        <expressionID>baaa1d08-ca82-4792-9544-40a76bac06a3</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>b2ebe12c-e2ec-4761-aafc-12bef14abffb</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>747d028d-407d-4265-a48c-ab4ab503a869</id>
+            <parentID />
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>Object</valueType>
+            <value />
+            <property>
+                <ownerID>9e412599-ffa6-41a6-985c-fc28d7bd5e4c</ownerID>
+                <name>value</name>
+                <type>Object</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>9e412599-ffa6-41a6-985c-fc28d7bd5e4c</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)kdtEntry.getCell(rowIndex,"expenseType")</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>baaa1d08-ca82-4792-9544-40a76bac06a3</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>name</value>
+        </simpleExpression>
+    </expressions>
+    <actions>
+        <action>
+            <id>2a8e3504-1650-4164-b059-7ca92741d0bb</id>
+            <name>Entry_expenseTypeName_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].actions.action[Entry_expenseTypeName_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].actions.action[Entry_expenseTypeName_ActionInfo].description</description>
+            <expressionID>91e47f30-47fb-4ebd-8306-576c7a06359b</expressionID>
+        </action>
+    </actions>
+    <rules>
+        <conditionRule>
+            <name>Entry_expenseTypeName_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="2a8e3504-1650-4164-b059-7ca92741d0bb" />
+                </action>
+            </actions>
+        </conditionRule>
+    </rules>
+    <resource>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].actions.action[Entry_expenseTypeName_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_name" />
+            <lang locale="zh_HK" value="攜帶字段屬性_name" />
+            <lang locale="zh_TW" value="攜帶字段屬性_name" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].actions.action[Entry_expenseTypeName_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_name" />
+            <lang locale="zh_HK" value="攜帶字段屬性_name" />
+            <lang locale="zh_TW" value="攜帶字段屬性_name" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="expenseType" />
+            <lang locale="zh_CN" value="expenseType" />
+            <lang locale="zh_TW" value="expenseType" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingRuleSet].rules.conditionRule[Entry_expenseTypeName_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</ruleSet>
+

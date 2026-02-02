@@ -1,0 +1,30 @@
+# 2021-12-01 收据打印单增加“作废成功回传”按钮【暂未部署】
+com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillControllerBean
+com.kingdee.eas.custom.businessbills.client.ReceiptPrintingBillListUI
+com.kingdee.eas.tm.im.util.ResInvoice4EleasingInterfaceUtil
+# 2021-12-29 发票单增加“作废成功回传”按钮【暂未部署】
+com.kingdee.eas.custom.bizinterface.app.InvoiceIntefaceLogControllerBean
+com.kingdee.eas.tm.im.client.MakeInvoiceListUICTEx
+# 2022-02-18 合同保存原来屏蔽了调息重算收入分布，现在打开这个功能【暂未部署】
+com.kingdee.eas.custom.businessbills.app.TenantContractControllerBean
+# 2022-03-11 调息收入分布计算功能（方文涛）这里可能还有别的文件，需要与方联系【暂未部署】
+com.kingdee.eas.custom.businessbills.IncomeDisClientUtil
+com.kingdee.eas.custom.businessbills.client.AdjustInterestMatterListUI
+com.kingdee.eas.custom.businessbills.client.TenantContractEditUI
+# 2022-03-14 收入分布自检发邮件给潘宇【已部署】
+（注意：custom根目录下面的文件确认是被本SVN管理起来的，可以整体发布）
+com.kingdee.eas.custom.*
+com.kingdee.eas.custom.client.*
+com.kingdee.eas.custom.app.*
+# 2022-05-07 陆燕龙修改，因“作废成功回传”按钮使用相同文件，并且未部署，先注释掉【已部署】
+com.kingdee.eas.custom.businessbills.client.ReceiptPrintingBillListUI
+# 2022-06-16 预收管理预制证增加经营租赁、回表优化【暂未部署】
+com.kingdee.eas.custom.util.GenerateVoucherTempUtil
+com.kingdee.eas.custom.bills.client.ContractPackageListUI
+com.kingdee.eas.custom.*
+com.kingdee.eas.custom.client.*
+com.kingdee.eas.custom.app.*
+#2022-07-05 Kevin Xu
+com.kingdee.eas.tim.im.client.MakeInvoiceFilterUI 
+com.kingdee.eas.tim.im.client.MakeInvoiceReqFilterUI
+以上两个文件直接用代码替换掉了标准产品的.class，但是不小心把备份的原文件污染了一下，请有机会找到原文件覆盖掉备份

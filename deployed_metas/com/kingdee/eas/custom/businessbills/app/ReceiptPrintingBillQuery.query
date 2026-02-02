@@ -1,0 +1,2604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.businessbills.app</package>
+    <name>ReceiptPrintingBillQuery</name>
+    <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].description</description>
+    <userDefined>false</userDefined>
+    <reportDataSource />
+    <bizUnitPK>com.kingdee.eas.custom.businessbills.ReceiptPrintingBill</bizUnitPK>
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>ReceiptPrintingBill</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[ReceiptPrintingBill].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBill" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>auditor</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[auditor].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>creator</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[creator].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lastUpdateUser</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[lastUpdateUser].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>handler</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[handler].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>contractNumber</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[contractNumber].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="TenantContract" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lessee</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[lessee].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.master.cssp.app" />
+                <key name="name" value="Customer" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>costType</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[costType].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.basedata.app" />
+                <key name="name" value="CostType" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>companyID</name>
+            <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[companyID].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="CompanyOrgUnit" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>NewUnit0</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="auditor" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit1</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit1].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit1" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit2</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="creator" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit3</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit3].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit3" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit4</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateUser" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bizDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[bizDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="bizDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bizDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>description</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[description].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="description" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="description" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>createTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[createTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="createTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="createTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[auditor.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[auditor.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[creator.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[creator.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateUser.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateUser.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[handler.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[handler.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>NewUnit9</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit9].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit9" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="handler" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit8</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit8].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit8" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Fivouchered</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[Fivouchered].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="Fivouchered" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="Fivouchered" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>contractNumber.number</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[contractNumber.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>5e78ad5d-1dfa-48b1-85d9-3636656f70e4</key>
+                    <parentUnit>
+                        <key name="name" value="contractNumber.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="contractNumber" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>acf437eb-884d-4be0-aaa7-6aca2fc293b5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[acf437eb-884d-4be0-aaa7-6aca2fc293b5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ab71db7f-6ab5-48b4-a3a7-931050976c73</key>
+                    <parentUnit>
+                        <key name="name" value="acf437eb-884d-4be0-aaa7-6aca2fc293b5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="contractNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>e0bffc74-f6f8-471a-a1cb-8a7b9d1b0afa</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[e0bffc74-f6f8-471a-a1cb-8a7b9d1b0afa].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>44b5c29e-3ce8-49ae-a435-3813db7c0bcb</key>
+                    <parentUnit>
+                        <key name="name" value="e0bffc74-f6f8-471a-a1cb-8a7b9d1b0afa" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="contractNumber" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>lessee.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lessee.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>23e0f405-b3c2-4788-9f78-c8fdf17d70a9</key>
+                    <parentUnit>
+                        <key name="name" value="lessee.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lessee" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>e3cbf943-fd5f-4692-9eba-c66dc6d3f263</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[e3cbf943-fd5f-4692-9eba-c66dc6d3f263].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ee3e9c02-34a4-4e1f-815f-77e2836c9672</key>
+                    <parentUnit>
+                        <key name="name" value="e3cbf943-fd5f-4692-9eba-c66dc6d3f263" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lessee" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>930b8f69-e2a8-419c-bd72-eddddb16c980</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[930b8f69-e2a8-419c-bd72-eddddb16c980].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ef9895e8-fb2f-48cb-85db-c8e51f04af3a</key>
+                    <parentUnit>
+                        <key name="name" value="930b8f69-e2a8-419c-bd72-eddddb16c980" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lessee" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>receiptDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>182c0ece-10c1-40aa-83cb-b4e17e80d5d4</key>
+                    <parentUnit>
+                        <key name="name" value="receiptDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="receiptDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>amount</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[amount].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>e889484a-aa8a-4a2a-9b8c-ed60c828d00f</key>
+                    <parentUnit>
+                        <key name="name" value="amount" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="amount" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>costType.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[costType.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ee431a8e-79ac-45de-8893-120e69162e94</key>
+                    <parentUnit>
+                        <key name="name" value="costType.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="costType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>777772e2-ba0c-4d1e-b1ed-39d0fd58f52c</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[777772e2-ba0c-4d1e-b1ed-39d0fd58f52c].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>8ebec322-32f5-49d3-9a19-30cb437b0356</key>
+                    <parentUnit>
+                        <key name="name" value="777772e2-ba0c-4d1e-b1ed-39d0fd58f52c" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="costType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>9a3ba033-c14e-4d6e-8b47-e6c71594e797</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[9a3ba033-c14e-4d6e-8b47-e6c71594e797].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>df6b4532-2496-4e0b-8a78-afaac2c641db</key>
+                    <parentUnit>
+                        <key name="name" value="9a3ba033-c14e-4d6e-8b47-e6c71594e797" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="costType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>periodNumber</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[periodNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>62aaec54-dd28-48b5-9fc3-87bb4afeab2b</key>
+                    <parentUnit>
+                        <key name="name" value="periodNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="periodNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>companyID.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[companyID.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>9b3f236c-b87d-436f-a090-2ab8d872941b</key>
+                    <parentUnit>
+                        <key name="name" value="companyID.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="companyID" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>b41fc962-a666-4467-9eeb-197038b231ba</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[b41fc962-a666-4467-9eeb-197038b231ba].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>7386b68a-d55c-46a1-8318-efce92ff64ba</key>
+                    <parentUnit>
+                        <key name="name" value="b41fc962-a666-4467-9eeb-197038b231ba" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="companyID" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>fc0bc596-23be-4d30-9ea2-b271f5a7b7e5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[fc0bc596-23be-4d30-9ea2-b271f5a7b7e5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>83f430b3-ffdb-4d1a-985a-74c3abe074ea</key>
+                    <parentUnit>
+                        <key name="name" value="fc0bc596-23be-4d30-9ea2-b271f5a7b7e5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="companyID" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>errorMsg4Voucher</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[errorMsg4Voucher].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>dfe3471c-d29e-46b5-a683-ac9073c02fc0</key>
+                    <parentUnit>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>InvoiceDescripiton</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[InvoiceDescripiton].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>d4c0222e-d1d3-4692-8cad-3306d73d15cf</key>
+                    <parentUnit>
+                        <key name="name" value="InvoiceDescripiton" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="InvoiceDescripiton" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>payType</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[payType].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>554a659a-6d2a-4435-8e8b-f5d0ee77ad66</key>
+                    <parentUnit>
+                        <key name="name" value="payType" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isPrint</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isPrint].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>dd791a15-be48-459f-8787-e3aa33f36786</key>
+                    <parentUnit>
+                        <key name="name" value="isPrint" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isPrint" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>printNumber</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[printNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7c890c9d-38bc-42f9-bb3c-461bdade45f5</key>
+                    <parentUnit>
+                        <key name="name" value="printNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="printNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isCancle</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isCancle].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>61a8742b-1480-48a2-8921-e0db3017b0c4</key>
+                    <parentUnit>
+                        <key name="name" value="isCancle" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isCancle" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>planId</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[planId].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2d900524-a80b-4af0-adeb-a8e747f3d23a</key>
+                    <parentUnit>
+                        <key name="name" value="planId" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="planId" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>tenantStr</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[tenantStr].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>88195899-3abc-4f29-a19c-a20935854857</key>
+                    <parentUnit>
+                        <key name="name" value="tenantStr" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="tenantStr" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>downUrl</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[downUrl].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>814e188e-8c58-4ea3-8fbc-9f755823e91e</key>
+                    <parentUnit>
+                        <key name="name" value="downUrl" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="downUrl" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>receiptType</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptType].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ee423b9c-a463-40b1-94fe-2dbd28f789ed</key>
+                    <parentUnit>
+                        <key name="name" value="receiptType" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="receiptType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>accViewUrl</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[accViewUrl].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0d84cbe9-60c1-462c-a608-928d9547522b</key>
+                    <parentUnit>
+                        <key name="name" value="accViewUrl" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accViewUrl" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>cosViewUrl</name>
+            <userDefined>true</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[cosViewUrl].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>03d5fa0b-1e8c-4724-a2a9-c56d193a227a</key>
+                    <parentUnit>
+                        <key name="name" value="cosViewUrl" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ReceiptPrintingBill" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="cosViewUrl" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+            <key name="name" value="ReceiptPrintingBillQuery" />
+        </query>
+    </defaultFilter>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].queryPK[QueryPK].description</description>
+        <keyProperties>
+            <queryField>
+                <key name="name" value="id" />
+            </queryField>
+        </keyProperties>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>NewJoin0</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="auditor" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit0" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit1" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin0" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin1</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="creator" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit2" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit3" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin2</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lastUpdateUser" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit5" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin2" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin4</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="handler" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit9" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit8" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin4" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>8aec525e-9b4a-4a4d-ba06-195843a10d0a</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="contractNumber" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>4152c8af-b21c-405f-ad8e-8da87ab4d9fb</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="acf437eb-884d-4be0-aaa7-6aca2fc293b5" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="e0bffc74-f6f8-471a-a1cb-8a7b9d1b0afa" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="8aec525e-9b4a-4a4d-ba06-195843a10d0a" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>189995b2-ecfb-4b00-9506-6a14f5a16169</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lessee" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>1cad97b1-26e2-4be3-a323-891c98d160fa</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="e3cbf943-fd5f-4692-9eba-c66dc6d3f263" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="930b8f69-e2a8-419c-bd72-eddddb16c980" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="189995b2-ecfb-4b00-9506-6a14f5a16169" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>8449480c-a12c-4334-b25a-aa27947b703d</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="costType" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>577a565c-0034-4f99-b951-a9fed876c079</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="777772e2-ba0c-4d1e-b1ed-39d0fd58f52c" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="9a3ba033-c14e-4d6e-8b47-e6c71594e797" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="8449480c-a12c-4334-b25a-aa27947b703d" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+        <join>
+            <name>c9714420-d8dc-4821-b15f-9a86a2c9ff90</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ReceiptPrintingBill" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="companyID" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>db17104a-d0c8-4e57-ac11-7da0542d9868</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="b41fc962-a666-4467-9eeb-197038b231ba" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="fc0bc596-23be-4d30-9ea2-b271f5a7b7e5" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="c9714420-d8dc-4821-b15f-9a86a2c9ff90" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.businessbills.app" />
+                <key name="name" value="ReceiptPrintingBillQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收据打印单" />
+            <lang locale="zh_HK" value="收據列印單" />
+            <lang locale="zh_TW" value="收據列印單" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="多分录基础单据查询" />
+            <lang locale="zh_HK" value="多分錄基礎單據查詢" />
+            <lang locale="zh_TW" value="多分錄基礎單據查詢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].extendedProperty.F7WindowTitle">
+            <lang locale="en_US" value="com.kingdee.eas.custom.businessbills.client.BusinessbillsResource.ReceiptPrintingBillQueryF7WindowTitle" />
+            <lang locale="zh_CN" value="com.kingdee.eas.custom.businessbills.client.BusinessbillsResource.ReceiptPrintingBillQueryF7WindowTitle" />
+            <lang locale="zh_TW" value="com.kingdee.eas.custom.businessbills.client.BusinessbillsResource.ReceiptPrintingBillQueryF7WindowTitle" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].extendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="收据打印单" />
+            <lang locale="zh_CN" value="收据打印单" />
+            <lang locale="zh_TW" value="收据打印单" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[ReceiptPrintingBill].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[auditor].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[companyID].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[contractNumber].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[costType].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[creator].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[handler].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[lastUpdateUser].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].subObjects.subEntity[lessee].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[777772e2-ba0c-4d1e-b1ed-39d0fd58f52c].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[930b8f69-e2a8-419c-bd72-eddddb16c980].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[9a3ba033-c14e-4d6e-8b47-e6c71594e797].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit1].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit3].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit8].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[NewUnit9].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[acf437eb-884d-4be0-aaa7-6aca2fc293b5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[b41fc962-a666-4467-9eeb-197038b231ba].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[e0bffc74-f6f8-471a-a1cb-8a7b9d1b0afa].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[e3cbf943-fd5f-4692-9eba-c66dc6d3f263].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.propertyUnit[fc0bc596-23be-4d30-9ea2-b271f5a7b7e5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[Fivouchered].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否生成凭证" />
+            <lang locale="zh_HK" value="是否生成憑證" />
+            <lang locale="zh_TW" value="是否生成憑證" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[Fivouchered].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[Fivouchered].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[InvoiceDescripiton].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="备注" />
+            <lang locale="zh_HK" value="備註" />
+            <lang locale="zh_TW" value="備註" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[InvoiceDescripiton].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[InvoiceDescripiton].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[accViewUrl].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="记账联预览地址" />
+            <lang locale="zh_HK" value="記賬聯預覽地址" />
+            <lang locale="zh_TW" value="記賬聯預覽地址" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[accViewUrl].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[accViewUrl].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[amount].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收款金额" />
+            <lang locale="zh_HK" value="收款金額" />
+            <lang locale="zh_TW" value="收款金額" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[amount].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[amount].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[auditor.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[auditor.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[bizDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务日期" />
+            <lang locale="zh_HK" value="業務日期" />
+            <lang locale="zh_TW" value="業務日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[bizDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[bizDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[companyID.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="公司" />
+            <lang locale="zh_HK" value="公司" />
+            <lang locale="zh_TW" value="公司" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[companyID.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[companyID.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[companyID.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[contractNumber.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="合同编号" />
+            <lang locale="zh_HK" value="合同編號" />
+            <lang locale="zh_TW" value="合同編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[contractNumber.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[contractNumber.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[contractNumber.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[cosViewUrl].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="客户联预览地址" />
+            <lang locale="zh_HK" value="客戶聯預覽地址" />
+            <lang locale="zh_TW" value="客戶聯預覽地址" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[cosViewUrl].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[cosViewUrl].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[costType.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="款项类型" />
+            <lang locale="zh_HK" value="款項類型" />
+            <lang locale="zh_TW" value="款項類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[costType.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[costType.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[costType.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[createTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建时间" />
+            <lang locale="zh_HK" value="創建時間" />
+            <lang locale="zh_TW" value="創建時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[createTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[createTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[creator.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[creator.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[description].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="参考信息" />
+            <lang locale="zh_HK" value="參考信息" />
+            <lang locale="zh_TW" value="參考信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[description].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[description].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[downUrl].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="下载地址" />
+            <lang locale="zh_HK" value="下載地址" />
+            <lang locale="zh_TW" value="下載地址" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[downUrl].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[downUrl].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[errorMsg4Voucher].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="凭证信息" />
+            <lang locale="zh_HK" value="憑證信息" />
+            <lang locale="zh_TW" value="憑證信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[handler.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[handler.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isCancle].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否作废" />
+            <lang locale="zh_HK" value="是否作廢" />
+            <lang locale="zh_TW" value="是否作廢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isCancle].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isCancle].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isPrint].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否打印" />
+            <lang locale="zh_HK" value="是否列印" />
+            <lang locale="zh_TW" value="是否列印" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isPrint].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[isPrint].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="最后修改时间" />
+            <lang locale="zh_HK" value="最後修改時間" />
+            <lang locale="zh_TW" value="最後修改時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateUser.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lastUpdateUser.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lessee.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="承租人" />
+            <lang locale="zh_HK" value="承租人" />
+            <lang locale="zh_TW" value="承租人" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lessee.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lessee.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[lessee.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据编号" />
+            <lang locale="zh_HK" value="單據編號" />
+            <lang locale="zh_TW" value="單據編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[payType].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="结算方式" />
+            <lang locale="zh_HK" value="結算方式" />
+            <lang locale="zh_TW" value="結算方式" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[payType].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[payType].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[periodNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="期次" />
+            <lang locale="zh_HK" value="期次" />
+            <lang locale="zh_TW" value="期次" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[periodNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[periodNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[planId].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="资金计划ID" />
+            <lang locale="zh_HK" value="資金計畫ID" />
+            <lang locale="zh_TW" value="資金計畫ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[planId].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[planId].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[printNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="打印次数" />
+            <lang locale="zh_HK" value="列印次數" />
+            <lang locale="zh_TW" value="列印次數" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[printNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[printNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="应收日期" />
+            <lang locale="zh_HK" value="應收日期" />
+            <lang locale="zh_TW" value="應收日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptType].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="收据类型" />
+            <lang locale="zh_HK" value="收據類型" />
+            <lang locale="zh_TW" value="收據類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptType].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[receiptType].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[tenantStr].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="承租人（新）" />
+            <lang locale="zh_HK" value="承租人（新）" />
+            <lang locale="zh_TW" value="承租人（新）" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[tenantStr].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.businessbills.app.ReceiptPrintingBillQuery].units.queryField[tenantStr].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+    </resource>
+</joinQuery>
+

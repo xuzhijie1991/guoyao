@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleSet xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.businessbills.app</package>
+    <name>AdjustInterestMatterRuleSet</name>
+    <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].alias</alias>
+    <description>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].description</description>
+    <userDefined>true</userDefined>
+    <expressions>
+        <groupExpression>
+            <id>748e0d3f-a4c7-483f-b1bb-2c9a80e053ad</id>
+            <parentID />
+            <source>contractPackage=contractNo.packageName</source>
+            <operator>=</operator>
+        </groupExpression>
+        <simpleExpression>
+            <id>65be2039-fe88-4b05-8d67-b758f755ac1e</id>
+            <parentID>748e0d3f-a4c7-483f-b1bb-2c9a80e053ad</parentID>
+            <source />
+            <type>PROPERTYACCESS</type>
+            <valueType>String</valueType>
+            <value />
+            <property>
+                <ownerID>0ee83b5a-38e3-4444-b1d4-b4a8ee51a315</ownerID>
+                <name>text</name>
+                <type>java.lang.String</type>
+            </property>
+        </simpleExpression>
+        <simpleExpression>
+            <id>0ee83b5a-38e3-4444-b1d4-b4a8ee51a315</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>txtcontractPackage</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>17ac6e8b-3eaa-4039-9a8a-abc6cbef7cd5</id>
+            <parentID>748e0d3f-a4c7-483f-b1bb-2c9a80e053ad</parentID>
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>String</valueType>
+            <value />
+            <method>
+                <ownerID>75e08872-0df1-4e06-8689-0635ff57eda3</ownerID>
+                <name>getProperty</name>
+                <type>Object</type>
+                <parameters>
+                    <parameter>
+                        <id>3e817dde-2bc9-4867-96a8-7a35af2685e6</id>
+                        <expressionID>bd2c62b9-d0e9-42c9-9d20-02a6a7e31ced</expressionID>
+                    </parameter>
+                    <parameter>
+                        <id>7f63a55a-3c36-4861-a425-1eceb2589182</id>
+                        <expressionID>67020951-621e-4485-8d74-1f55ef31e061</expressionID>
+                    </parameter>
+                </parameters>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>75e08872-0df1-4e06-8689-0635ff57eda3</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>com.kingdee.bos.ui.face.UIRuleUtil</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>bd2c62b9-d0e9-42c9-9d20-02a6a7e31ced</id>
+            <parentID />
+            <source />
+            <type>METHODINVOKE</type>
+            <valueType>Object</valueType>
+            <value />
+            <method>
+                <ownerID>4d2ea719-dcef-491f-aa5f-08422c6f1209</ownerID>
+                <name>getData</name>
+                <type>Object</type>
+            </method>
+        </simpleExpression>
+        <simpleExpression>
+            <id>4d2ea719-dcef-491f-aa5f-08422c6f1209</id>
+            <parentID />
+            <source />
+            <type>VARIANT</type>
+            <valueType>UNKOWN</valueType>
+            <value>(com.kingdee.bos.dao.IObjectValue)prmtcontractNo</value>
+        </simpleExpression>
+        <simpleExpression>
+            <id>67020951-621e-4485-8d74-1f55ef31e061</id>
+            <parentID />
+            <source />
+            <type>CONST</type>
+            <valueType>String</valueType>
+            <value>packageName</value>
+        </simpleExpression>
+    </expressions>
+    <actions>
+        <action>
+            <id>1bc99701-759d-46ca-90a4-04f872405a56</id>
+            <name>AdjustInterestMatter_contractPackage_ActionInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].actions.action[AdjustInterestMatter_contractPackage_ActionInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].actions.action[AdjustInterestMatter_contractPackage_ActionInfo].description</description>
+            <expressionID>748e0d3f-a4c7-483f-b1bb-2c9a80e053ad</expressionID>
+        </action>
+    </actions>
+    <rules>
+        <conditionRule>
+            <name>AdjustInterestMatter_contractPackage_RuleInfo</name>
+            <alias>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].alias</alias>
+            <description>ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].description</description>
+            <ruleType>withproperty</ruleType>
+            <eventObjectName />
+            <eventType>CHANGE</eventType>
+            <eventName>CHANGE</eventName>
+            <actions>
+                <action>
+                    <key name="id" value="1bc99701-759d-46ca-90a4-04f872405a56" />
+                </action>
+            </actions>
+        </conditionRule>
+    </rules>
+    <resource>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].actions.action[AdjustInterestMatter_contractPackage_ActionInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_packageName" />
+            <lang locale="zh_HK" value="攜帶字段屬性_packageName" />
+            <lang locale="zh_TW" value="攜帶字段屬性_packageName" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].actions.action[AdjustInterestMatter_contractPackage_ActionInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="携带字段属性_packageName" />
+            <lang locale="zh_HK" value="攜帶字段屬性_packageName" />
+            <lang locale="zh_TW" value="攜帶字段屬性_packageName" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].extendedProperty.columnName">
+            <lang locale="en_US" value="contractNo" />
+            <lang locale="zh_CN" value="contractNo" />
+            <lang locale="zh_TW" value="contractNo" />
+        </rs>
+        <rs key="ruleSet[com.kingdee.eas.custom.businessbills.app.AdjustInterestMatterRuleSet].rules.conditionRule[AdjustInterestMatter_contractPackage_RuleInfo].extendedProperty.userDefined">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+    </resource>
+</ruleSet>
+

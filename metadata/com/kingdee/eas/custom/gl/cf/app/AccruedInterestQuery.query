@@ -1,0 +1,3044 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.cf.app</package>
+    <name>AccruedInterestQuery</name>
+    <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].description</description>
+    <userDefined>false</userDefined>
+    <reportDataSource />
+    <bizUnitPK>com.kingdee.eas.custom.gl.cf.AccruedInterest</bizUnitPK>
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>AccruedInterest</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[AccruedInterest].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterest" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>auditor</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[auditor].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>creator</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[creator].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lastUpdateUser</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[lastUpdateUser].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>handler</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[handler].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>bank</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[bank].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Bank" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>currency</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[currency].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Currency" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>period</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[period].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Period" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>company</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[company].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="CompanyOrgUnit" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>NewUnit0</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="auditor" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit1</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit1].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit1" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit2</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="creator" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit3</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit3].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit3" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit4</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateUser" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bizDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bizDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="bizDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bizDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>description</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[description].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="description" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="description" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>createTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[createTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="createTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="createTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[auditor.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[auditor.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[creator.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[creator.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateUser.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateUser.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[handler.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[handler.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>NewUnit9</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit9].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit9" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="handler" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit8</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit8].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit8" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Fivouchered</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[Fivouchered].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="Fivouchered" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="Fivouchered" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>contractNum</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[contractNum].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>17acd047-eb5d-4e51-8d86-83a7b93cd1ba</key>
+                    <parentUnit>
+                        <key name="name" value="contractNum" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="contractNum" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isSameIndustry</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isSameIndustry].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>fe1cfdb3-e61f-4e42-9462-3a7012d9ce85</key>
+                    <parentUnit>
+                        <key name="name" value="isSameIndustry" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isSameIndustry" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isPledge</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isPledge].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>650c6333-cf20-472d-8cc9-0f546b2bdac0</key>
+                    <parentUnit>
+                        <key name="name" value="isPledge" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isPledge" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isBail</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isBail].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>c6d37fff-be4f-4825-a346-d0ceb9ac7db3</key>
+                    <parentUnit>
+                        <key name="name" value="isBail" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isBail" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>month</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[month].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>4273cfd4-b36f-44b5-9ddd-5c59ed04b33d</key>
+                    <parentUnit>
+                        <key name="name" value="month" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="month" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bank.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bank.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>3dccc680-7b6b-447b-8738-880249f9e482</key>
+                    <parentUnit>
+                        <key name="name" value="bank.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="bank" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>b3089930-3f5c-4337-b03e-b3425181dac7</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[b3089930-3f5c-4337-b03e-b3425181dac7].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>cde865ae-773f-4cfd-b7ad-12e72ea70db5</key>
+                    <parentUnit>
+                        <key name="name" value="b3089930-3f5c-4337-b03e-b3425181dac7" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bank" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>cd32bc5f-9ec6-451f-b955-297d425ffb39</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[cd32bc5f-9ec6-451f-b955-297d425ffb39].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>a0de7328-9e59-427c-a7cf-1d0a58a9f0f5</key>
+                    <parentUnit>
+                        <key name="name" value="cd32bc5f-9ec6-451f-b955-297d425ffb39" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="bank" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>currency.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[currency.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>6000040d-5060-48d5-92d2-ef092302a659</key>
+                    <parentUnit>
+                        <key name="name" value="currency.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="currency" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>4b796653-3149-4040-a1a9-da7ff33d6c8e</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[4b796653-3149-4040-a1a9-da7ff33d6c8e].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>a5578e11-624a-41c2-8559-d253f8348b85</key>
+                    <parentUnit>
+                        <key name="name" value="4b796653-3149-4040-a1a9-da7ff33d6c8e" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="currency" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>a041d8ec-36a3-4d2a-821a-c6b984f23c56</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[a041d8ec-36a3-4d2a-821a-c6b984f23c56].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>b44c22f8-b39f-4b07-8daf-2746f6fafa5b</key>
+                    <parentUnit>
+                        <key name="name" value="a041d8ec-36a3-4d2a-821a-c6b984f23c56" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="currency" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>lendingRate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingRate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>cd3a9422-8c2c-4606-b6b4-90254fd4733e</key>
+                    <parentUnit>
+                        <key name="name" value="lendingRate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lendingRate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>leftCapital</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[leftCapital].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>8335eb74-0154-44f3-9fe3-b643bcf8f702</key>
+                    <parentUnit>
+                        <key name="name" value="leftCapital" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="leftCapital" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>startDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[startDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>51fde0b9-0818-4bfa-9e3b-fe49ae3a1d16</key>
+                    <parentUnit>
+                        <key name="name" value="startDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="startDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>endDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[endDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7ec491b4-e651-4945-b99b-7fdc6d5000c1</key>
+                    <parentUnit>
+                        <key name="name" value="endDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="endDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>days</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[days].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>fd941f9e-d2c8-4c35-93c6-1c0036d55d02</key>
+                    <parentUnit>
+                        <key name="name" value="days" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="days" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>rate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b93c543d-3e4d-48ad-9ce4-0993cd5f61d6</key>
+                    <parentUnit>
+                        <key name="name" value="rate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="rate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>sectionRate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionRate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>80c3dbde-1431-4ad9-9b68-ef280ff21bfe</key>
+                    <parentUnit>
+                        <key name="name" value="sectionRate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="sectionRate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>sectionCapital</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionCapital].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>5bedddf8-1e80-44eb-9e9b-545400b1a752</key>
+                    <parentUnit>
+                        <key name="name" value="sectionCapital" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="sectionCapital" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>sectionTax</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionTax].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>79db6e15-4d88-4b8d-8b44-9fdfcb376bc5</key>
+                    <parentUnit>
+                        <key name="name" value="sectionTax" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="sectionTax" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>rateAdjust</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rateAdjust].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>76cf6f41-8351-4f77-821b-6eda3419bf4e</key>
+                    <parentUnit>
+                        <key name="name" value="rateAdjust" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="rateAdjust" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>capitalAdjust</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[capitalAdjust].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2b56c738-b58d-41f7-af24-e11be46d13d4</key>
+                    <parentUnit>
+                        <key name="name" value="capitalAdjust" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="capitalAdjust" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>taxAdjust</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[taxAdjust].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>02961fcc-facf-4e1c-a1f3-005b39ecb137</key>
+                    <parentUnit>
+                        <key name="name" value="taxAdjust" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="taxAdjust" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isAccrue</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isAccrue].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>e70fe54c-589c-46d3-bd8b-9e21aadd3210</key>
+                    <parentUnit>
+                        <key name="name" value="isAccrue" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isAccrue" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>period.number</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[period.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>664ead0d-756d-4b04-892a-734496757eaf</key>
+                    <parentUnit>
+                        <key name="name" value="period.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="period" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>c46ebd95-4497-4b54-919e-7bdf9459299b</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[c46ebd95-4497-4b54-919e-7bdf9459299b].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>3e5e63cd-d4e9-4098-80d1-d300c6110ba4</key>
+                    <parentUnit>
+                        <key name="name" value="c46ebd95-4497-4b54-919e-7bdf9459299b" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="period" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>acf42ef8-0c31-4453-a078-965b8475b196</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[acf42ef8-0c31-4453-a078-965b8475b196].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>efbd0298-b4bd-4bff-aabe-56b7fd4dc2be</key>
+                    <parentUnit>
+                        <key name="name" value="acf42ef8-0c31-4453-a078-965b8475b196" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="period" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>company.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[company.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>6bcfcd08-8704-4ce3-814d-532e7f25fd0a</key>
+                    <parentUnit>
+                        <key name="name" value="company.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>77aacece-03df-42ca-a9c4-5c06b631595f</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[77aacece-03df-42ca-a9c4-5c06b631595f].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>af158d2f-91f3-4785-b7a4-e34568d38d3e</key>
+                    <parentUnit>
+                        <key name="name" value="77aacece-03df-42ca-a9c4-5c06b631595f" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="company" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>07cb87c6-0f24-4b03-b336-f2923e2db886</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[07cb87c6-0f24-4b03-b336-f2923e2db886].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ce66966f-8bb5-4b25-b31e-a04fcd6783ea</key>
+                    <parentUnit>
+                        <key name="name" value="07cb87c6-0f24-4b03-b336-f2923e2db886" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>periodDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[periodDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>78791040-16d3-42e8-aa3c-28aac561ebb9</key>
+                    <parentUnit>
+                        <key name="name" value="periodDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="periodDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>loanType</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanType].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b1d6d4af-e119-4df6-ac2a-fb009caa4cb0</key>
+                    <parentUnit>
+                        <key name="name" value="loanType" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="loanType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>errorMsg4Voucher</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[errorMsg4Voucher].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>a6b6d21a-2a95-4cee-ba05-8a6d945e7779</key>
+                    <parentUnit>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>dataSouce</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[dataSouce].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>35f0b975-9a45-4e5a-8c16-c45ef95d815c</key>
+                    <parentUnit>
+                        <key name="name" value="dataSouce" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="dataSouce" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lendingLimit</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingLimit].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>32b5fb16-cf9d-4e09-9a29-b50e354ee670</key>
+                    <parentUnit>
+                        <key name="name" value="lendingLimit" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lendingLimit" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>loanKind</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanKind].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>315a60c8-ce45-4b44-9b61-371ae651dc84</key>
+                    <parentUnit>
+                        <key name="name" value="loanKind" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="AccruedInterest" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="loanKind" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+            <key name="name" value="AccruedInterestQuery" />
+        </query>
+    </defaultFilter>
+    <defaultSorters>
+        <querySorterItem>
+            <propertyName>number</propertyName>
+            <sortType>ASC</sortType>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+            <configured>false</configured>
+        </querySorterItem>
+    </defaultSorters>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].queryPK[QueryPK].description</description>
+        <keyProperties>
+            <queryField>
+                <key name="name" value="id" />
+            </queryField>
+        </keyProperties>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>NewJoin0</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="auditor" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit0" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit1" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin0" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin1</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="creator" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit2" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit3" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin2</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lastUpdateUser" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit5" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin2" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin4</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="handler" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit9" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit8" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin4" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>0f28dfa9-34e6-44fd-844e-4528b745ad58</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="bank" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>b36284b7-0f3a-4169-95f1-9ff2fca5f657</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="b3089930-3f5c-4337-b03e-b3425181dac7" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="cd32bc5f-9ec6-451f-b955-297d425ffb39" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="0f28dfa9-34e6-44fd-844e-4528b745ad58" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>4f656f39-54bf-45e6-920f-5c4401f1bf3c</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="currency" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>8f6e79e7-9ee4-43e0-8f11-22fbdf3219cc</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="4b796653-3149-4040-a1a9-da7ff33d6c8e" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="a041d8ec-36a3-4d2a-821a-c6b984f23c56" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="4f656f39-54bf-45e6-920f-5c4401f1bf3c" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>9fbc730d-5312-46b6-a685-8d9d3deef4a6</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="period" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>a00a47e6-966a-4e55-891b-9dd8b07018d4</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="c46ebd95-4497-4b54-919e-7bdf9459299b" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="acf42ef8-0c31-4453-a078-965b8475b196" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="9fbc730d-5312-46b6-a685-8d9d3deef4a6" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+        <join>
+            <name>d71cef4c-d12a-42b2-bf72-b5be99481aa9</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="AccruedInterest" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="company" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>51f4a896-1917-4b85-b35b-bec845d8fec9</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="77aacece-03df-42ca-a9c4-5c06b631595f" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="07cb87c6-0f24-4b03-b336-f2923e2db886" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="d71cef4c-d12a-42b2-bf72-b5be99481aa9" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="AccruedInterestQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="应计会计利息" />
+            <lang locale="zh_HK" value="應計會計利息" />
+            <lang locale="zh_TW" value="應計會計利息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].defaultSorters.querySorterItemextendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="多分录基础单据模板" />
+            <lang locale="zh_CN" value="多分录基础单据模板" />
+            <lang locale="zh_TW" value="多分录基础单据模板" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="多分录基础单据查询" />
+            <lang locale="zh_HK" value="多分錄基礎單據查詢" />
+            <lang locale="zh_TW" value="多分錄基礎單據查詢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].extendedProperty.F7WindowTitle">
+            <lang locale="en_US" value="com.kingdee.eas.custom.gl.cf.client.CfResource.AccruedInterestQueryF7WindowTitle" />
+            <lang locale="zh_CN" value="com.kingdee.eas.custom.gl.cf.client.CfResource.AccruedInterestQueryF7WindowTitle" />
+            <lang locale="zh_TW" value="com.kingdee.eas.custom.gl.cf.client.CfResource.AccruedInterestQueryF7WindowTitle" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].extendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="应计会计利息" />
+            <lang locale="zh_CN" value="应计会计利息" />
+            <lang locale="zh_TW" value="应计会计利息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[AccruedInterest].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[auditor].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[bank].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[company].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[creator].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[currency].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[handler].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[lastUpdateUser].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].subObjects.subEntity[period].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[07cb87c6-0f24-4b03-b336-f2923e2db886].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[4b796653-3149-4040-a1a9-da7ff33d6c8e].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[77aacece-03df-42ca-a9c4-5c06b631595f].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit1].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit3].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit8].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[NewUnit9].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[a041d8ec-36a3-4d2a-821a-c6b984f23c56].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[acf42ef8-0c31-4453-a078-965b8475b196].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[b3089930-3f5c-4337-b03e-b3425181dac7].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[c46ebd95-4497-4b54-919e-7bdf9459299b].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.propertyUnit[cd32bc5f-9ec6-451f-b955-297d425ffb39].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[Fivouchered].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否生成凭证" />
+            <lang locale="zh_HK" value="是否生成憑證" />
+            <lang locale="zh_TW" value="是否生成憑證" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[Fivouchered].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[Fivouchered].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[auditor.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[auditor.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bank.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="提款银行" />
+            <lang locale="zh_HK" value="提款銀行" />
+            <lang locale="zh_TW" value="提款銀行" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bank.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bank.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bank.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bizDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务日期" />
+            <lang locale="zh_HK" value="業務日期" />
+            <lang locale="zh_TW" value="業務日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bizDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[bizDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[capitalAdjust].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="成本调整" />
+            <lang locale="zh_HK" value="成本調整" />
+            <lang locale="zh_TW" value="成本調整" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[capitalAdjust].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[capitalAdjust].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[company.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="公司" />
+            <lang locale="zh_HK" value="公司" />
+            <lang locale="zh_TW" value="公司" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[company.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[company.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[company.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[contractNum].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="贷款合同编号" />
+            <lang locale="zh_HK" value="貸款合同編號" />
+            <lang locale="zh_TW" value="貸款合同編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[contractNum].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[contractNum].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[createTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建时间" />
+            <lang locale="zh_HK" value="創建時間" />
+            <lang locale="zh_TW" value="創建時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[createTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[createTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[creator.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[creator.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[currency.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="币种" />
+            <lang locale="zh_HK" value="幣種" />
+            <lang locale="zh_TW" value="幣種" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[currency.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[currency.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[currency.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[dataSouce].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="数据来源" />
+            <lang locale="zh_HK" value="數據來源" />
+            <lang locale="zh_TW" value="數據來源" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[dataSouce].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[dataSouce].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[days].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计息天数" />
+            <lang locale="zh_HK" value="計息天數" />
+            <lang locale="zh_TW" value="計息天數" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[days].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[days].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[description].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="参考信息" />
+            <lang locale="zh_HK" value="參考信息" />
+            <lang locale="zh_TW" value="參考信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[description].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[description].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[endDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计息截止日" />
+            <lang locale="zh_HK" value="計息截止日" />
+            <lang locale="zh_TW" value="計息截止日" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[endDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[endDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[errorMsg4Voucher].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="预制证错误信息" />
+            <lang locale="zh_HK" value="預製證錯誤信息" />
+            <lang locale="zh_TW" value="預製證錯誤信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[handler.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[handler.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isAccrue].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否计提" />
+            <lang locale="zh_HK" value="是否計提" />
+            <lang locale="zh_TW" value="是否計提" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isAccrue].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isAccrue].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isBail].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否担保" />
+            <lang locale="zh_HK" value="是否擔保" />
+            <lang locale="zh_TW" value="是否擔保" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isBail].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isBail].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isPledge].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否质押" />
+            <lang locale="zh_HK" value="是否質押" />
+            <lang locale="zh_TW" value="是否質押" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isPledge].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isPledge].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isSameIndustry].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否同业" />
+            <lang locale="zh_HK" value="是否同業" />
+            <lang locale="zh_TW" value="是否同業" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isSameIndustry].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[isSameIndustry].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="最后修改时间" />
+            <lang locale="zh_HK" value="最後修改時間" />
+            <lang locale="zh_TW" value="最後修改時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateUser.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lastUpdateUser.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[leftCapital].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="剩余本金" />
+            <lang locale="zh_HK" value="剩餘本金" />
+            <lang locale="zh_TW" value="剩餘本金" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[leftCapital].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[leftCapital].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingLimit].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="贷款期限" />
+            <lang locale="zh_HK" value="貸款期限" />
+            <lang locale="zh_TW" value="貸款期限" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingLimit].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingLimit].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingRate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="贷款利率" />
+            <lang locale="zh_HK" value="貸款利率" />
+            <lang locale="zh_TW" value="貸款利率" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingRate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[lendingRate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanKind].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="借款品种" />
+            <lang locale="zh_HK" value="借款品種" />
+            <lang locale="zh_TW" value="借款品種" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanKind].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanKind].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanType].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="借款类型" />
+            <lang locale="zh_HK" value="借款類型" />
+            <lang locale="zh_TW" value="借款類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanType].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[loanType].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[month].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计息月份" />
+            <lang locale="zh_HK" value="計息月份" />
+            <lang locale="zh_TW" value="計息月份" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[month].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[month].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据编号" />
+            <lang locale="zh_HK" value="單據編號" />
+            <lang locale="zh_TW" value="單據編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[period.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="会计期间" />
+            <lang locale="zh_HK" value="會計期間" />
+            <lang locale="zh_TW" value="會計期間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[period.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[period.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[period.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[periodDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="记账日期" />
+            <lang locale="zh_HK" value="記賬日期" />
+            <lang locale="zh_TW" value="記賬日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[periodDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[periodDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rateAdjust].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="应计会计利息调整" />
+            <lang locale="zh_HK" value="應計會計利息調整" />
+            <lang locale="zh_TW" value="應計會計利息調整" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rateAdjust].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rateAdjust].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计息利率" />
+            <lang locale="zh_HK" value="計息利率" />
+            <lang locale="zh_TW" value="計息利率" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[rate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionCapital].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="分段成本" />
+            <lang locale="zh_HK" value="分段成本" />
+            <lang locale="zh_TW" value="分段成本" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionCapital].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionCapital].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionRate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="分段会计利息" />
+            <lang locale="zh_HK" value="分段會計利息" />
+            <lang locale="zh_TW" value="分段會計利息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionRate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionRate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionTax].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="分段税额" />
+            <lang locale="zh_HK" value="分段稅額" />
+            <lang locale="zh_TW" value="分段稅額" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionTax].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[sectionTax].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[startDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="计息起始日" />
+            <lang locale="zh_HK" value="計息起始日" />
+            <lang locale="zh_TW" value="計息起始日" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[startDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[startDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[taxAdjust].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="税额调整" />
+            <lang locale="zh_HK" value="稅額調整" />
+            <lang locale="zh_TW" value="稅額調整" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[taxAdjust].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.AccruedInterestQuery].units.queryField[taxAdjust].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+    </resource>
+</joinQuery>
+

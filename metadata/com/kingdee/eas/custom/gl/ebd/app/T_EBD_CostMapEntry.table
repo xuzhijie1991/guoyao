@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataTable xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.ebd.app</package>
+    <name>T_EBD_CostMapEntry</name>
+    <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].alias</alias>
+    <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].description</description>
+    <userDefined>false</userDefined>
+    <bizUnitPK />
+    <columns>
+        <column>
+            <name>FSeq</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FSeq].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FSeq].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>true</isNullable>
+            <defaultValue />
+            <sqlType>INT</sqlType>
+            <length>4</length>
+            <scale>0</scale>
+            <precision>4</precision>
+        </column>
+        <column>
+            <name>FID</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FID].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FID].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>false</isNullable>
+            <defaultValue>''</defaultValue>
+            <sqlType>VARCHAR</sqlType>
+            <length>44</length>
+            <scale>0</scale>
+            <precision>44</precision>
+        </column>
+        <column>
+            <name>FParentID</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FParentID].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FParentID].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>true</isNullable>
+            <defaultValue />
+            <sqlType>VARCHAR</sqlType>
+            <length>44</length>
+            <scale>0</scale>
+            <precision>44</precision>
+        </column>
+        <column>
+            <name>FBudgeting</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FBudgeting].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FBudgeting].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>true</isNullable>
+            <defaultValue />
+            <sqlType>NVARCHAR</sqlType>
+            <length>100</length>
+            <scale>0</scale>
+            <precision>0</precision>
+        </column>
+        <column>
+            <name>FassistActItem</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FassistActItem].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FassistActItem].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>true</isNullable>
+            <defaultValue />
+            <sqlType>VARCHAR</sqlType>
+            <length>44</length>
+            <scale>0</scale>
+            <precision>0</precision>
+        </column>
+        <column>
+            <name>FasstActTypeGroup</name>
+            <alias>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FasstActTypeGroup].alias</alias>
+            <description>dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FasstActTypeGroup].description</description>
+            <userDefined>false</userDefined>
+            <isMultilingual>false</isMultilingual>
+            <isEncoded>false</isEncoded>
+            <isNullable>true</isNullable>
+            <defaultValue />
+            <sqlType>VARCHAR</sqlType>
+            <length>44</length>
+            <scale>0</scale>
+            <precision>0</precision>
+        </column>
+    </columns>
+    <primaryKey>
+        <name>PK_EBD_CostMEIDarr</name>
+        <userDefined>false</userDefined>
+        <primaryKeyColumns>
+            <primaryKeyColumn>
+                <indexID>0</indexID>
+                <sortType>ASC</sortType>
+                <column>
+                    <key name="name" value="FID" />
+                </column>
+            </primaryKeyColumn>
+        </primaryKeyColumns>
+    </primaryKey>
+    <foreignKeys>
+        <foreignKey>
+            <name>FK_EBD_CostMEPrnh0</name>
+            <userDefined>false</userDefined>
+            <refTable>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.app" />
+                <key name="name" value="T_EBD_CostMap" />
+            </refTable>
+            <fkColumnPairs>
+                <fkColumnPair>
+                    <sequence>0</sequence>
+                    <refColumn>
+                        <key name="name" value="FID" />
+                    </refColumn>
+                    <fkColumn>
+                        <key name="name" value="FParentID" />
+                    </fkColumn>
+                </fkColumnPair>
+            </fkColumnPairs>
+        </foreignKey>
+    </foreignKeys>
+    <resource>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="分录" />
+            <lang locale="zh_HK" value="分錄" />
+            <lang locale="zh_TW" value="分錄" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FBudgeting].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="对应预算系统字段" />
+            <lang locale="zh_HK" value="對應預算系統字段" />
+            <lang locale="zh_TW" value="對應預算系統字段" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FBudgeting].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="对应预算系统字段" />
+            <lang locale="zh_HK" value="對應預算系統字段" />
+            <lang locale="zh_TW" value="對應預算系統字段" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FID].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FID].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FParentID].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FParentID].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FSeq].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据分录序列号" />
+            <lang locale="zh_HK" value="單據分錄序列號" />
+            <lang locale="zh_TW" value="單據分錄序列號" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FSeq].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据分录序列号（定义为序列属性即使用{seq}）" />
+            <lang locale="zh_HK" value="單據分錄序列號（定義為序列屬性即使用{seq}）" />
+            <lang locale="zh_TW" value="單據分錄序列號（定義為序列屬性即使用{seq}）" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FassistActItem].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="辅助核算项" />
+            <lang locale="zh_HK" value="輔助核算項" />
+            <lang locale="zh_TW" value="輔助核算項" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FassistActItem].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="辅助核算项类型" />
+            <lang locale="zh_HK" value="輔助核算項類型" />
+            <lang locale="zh_TW" value="輔助核算項類型" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FasstActTypeGroup].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="辅助核算项类别" />
+            <lang locale="zh_HK" value="輔助核算項類別" />
+            <lang locale="zh_TW" value="輔助核算項類別" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].columns.column[FasstActTypeGroup].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="辅助核算项类别" />
+            <lang locale="zh_HK" value="輔助核算項類別" />
+            <lang locale="zh_TW" value="輔助核算項類別" />
+        </rs>
+        <rs key="dataTable[com.kingdee.eas.custom.gl.ebd.app.T_EBD_CostMapEntry].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+    </resource>
+</dataTable>
+

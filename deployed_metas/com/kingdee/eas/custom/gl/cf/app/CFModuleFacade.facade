@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<facade xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.cf.app</package>
+    <name>CFModuleFacade</name>
+    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].alias</alias>
+    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].description</description>
+    <userDefined>false</userDefined>
+    <bosType>F735D0B0</bosType>
+    <stereoType>false</stereoType>
+    <businessImplName>com.kingdee.eas.custom.gl.cf.CFModuleFacade</businessImplName>
+    <businessControllerName>com.kingdee.eas.custom.gl.cf.app.CFModuleFacadeController</businessControllerName>
+    <accessLevel>public</accessLevel>
+    <subClassingMode>normal</subClassingMode>
+    <methods>
+        <method>
+            <name>removeProVoucher</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].description</description>
+            <innerID>e83a74cd-84cf-4475-bf84-ff732c5ede3d</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType>String</returnValueType>
+            <metadataRef />
+            <transactionAttribute>Required</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>billID</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billID].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billID].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+                <parameter>
+                    <name>billNum</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billNum].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billNum].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>checkValiateOfRemove</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].description</description>
+            <innerID>7807c9a7-483f-464d-a22d-bb0629ca9da0</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType />
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>billInfo</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].parameters.parameter[billInfo].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].parameters.parameter[billInfo].description</description>
+                    <direction>in</direction>
+                    <dataType>ObjectValue</dataType>
+                    <metadataRef>com.kingdee.eas.custom.businessbills.app.ActProVoucher</metadataRef>
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>checkActPro4LoanKind</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].description</description>
+            <innerID>6f4100c6-72a6-45b5-ada3-4bec4d0dbce8</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType>java.lang.StringBuffer</returnValueType>
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>templeteNum</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].parameters.parameter[templeteNum].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].parameters.parameter[templeteNum].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>genProVoucherPackage</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].description</description>
+            <innerID>7925964d-2bc9-4870-9dcd-33bec77f8a9e</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType>String</returnValueType>
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>billIds</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].parameters.parameter[billIds].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].parameters.parameter[billIds].description</description>
+                    <direction>in</direction>
+                    <dataType>java.util.Set</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>creatBotpRelation</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].description</description>
+            <innerID>2be0e70d-2b95-4fd1-b7d7-1fdbb8eb1f84</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType />
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>sourceBillId</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[sourceBillId].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[sourceBillId].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+                <parameter>
+                    <name>destBillId</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[destBillId].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[destBillId].description</description>
+                    <direction>in</direction>
+                    <dataType>String</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>removeProVoucherPackage</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].alias</alias>
+            <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].description</description>
+            <innerID>996e5b33-c4d1-4a97-a371-cec1e724a54b</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType>String</returnValueType>
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <parameters>
+                <parameter>
+                    <name>billIds</name>
+                    <alias>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].parameters.parameter[billIds].alias</alias>
+                    <description>facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].parameters.parameter[billIds].description</description>
+                    <direction>in</direction>
+                    <dataType>java.util.Set</dataType>
+                    <metadataRef />
+                    <userDefined>false</userDefined>
+                </parameter>
+            </parameters>
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+    </methods>
+    <resource>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="资财模块功能" />
+            <lang locale="zh_HK" value="資財模組功能" />
+            <lang locale="zh_TW" value="資財模組功能" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核查预制证模板" />
+            <lang locale="zh_HK" value="核查預製證範本" />
+            <lang locale="zh_TW" value="核查預製證範本" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].parameters.parameter[templeteNum].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="模板编码" />
+            <lang locale="zh_HK" value="範本編碼" />
+            <lang locale="zh_TW" value="範本編碼" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkActPro4LoanKind].parameters.parameter[templeteNum].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="校验预制证" />
+            <lang locale="zh_HK" value="校驗預製證" />
+            <lang locale="zh_TW" value="校驗預製證" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].parameters.parameter[billInfo].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据对象" />
+            <lang locale="zh_HK" value="單據對象" />
+            <lang locale="zh_TW" value="單據對象" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[checkValiateOfRemove].parameters.parameter[billInfo].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建BOTP关系" />
+            <lang locale="zh_HK" value="創建BOTP關係" />
+            <lang locale="zh_TW" value="創建BOTP關係" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[destBillId].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="目标单据ID" />
+            <lang locale="zh_HK" value="目標單據ID" />
+            <lang locale="zh_TW" value="目標單據ID" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[destBillId].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[sourceBillId].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="源单据ID" />
+            <lang locale="zh_HK" value="源單據ID" />
+            <lang locale="zh_TW" value="源單據ID" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[creatBotpRelation].parameters.parameter[sourceBillId].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="打包生成预制证" />
+            <lang locale="zh_HK" value="打包生成預製證" />
+            <lang locale="zh_TW" value="打包生成預製證" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].parameters.parameter[billIds].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据ID集合" />
+            <lang locale="zh_HK" value="單據ID集合" />
+            <lang locale="zh_TW" value="單據ID集合" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[genProVoucherPackage].parameters.parameter[billIds].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="删除合并凭证" />
+            <lang locale="zh_HK" value="刪除合併憑證" />
+            <lang locale="zh_TW" value="刪除合併憑證" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].parameters.parameter[billIds].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据ID集合" />
+            <lang locale="zh_HK" value="單據ID集合" />
+            <lang locale="zh_TW" value="單據ID集合" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucherPackage].parameters.parameter[billIds].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="删除预制证" />
+            <lang locale="zh_HK" value="刪除預製證" />
+            <lang locale="zh_TW" value="刪除預製證" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billID].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据ID" />
+            <lang locale="zh_HK" value="單據ID" />
+            <lang locale="zh_TW" value="單據ID" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billID].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billNum].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据编号" />
+            <lang locale="zh_HK" value="單據編號" />
+            <lang locale="zh_TW" value="單據編號" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.gl.cf.app.CFModuleFacade].methods.method[removeProVoucher].parameters.parameter[billNum].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+    </resource>
+</facade>
+

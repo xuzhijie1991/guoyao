@@ -1,0 +1,2289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.ebd.basedata.app</package>
+    <name>ExpenseTypeAccountMappingQuery</name>
+    <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].description</description>
+    <userDefined>false</userDefined>
+    <reportDataSource />
+    <bizUnitPK>com.kingdee.eas.custom.gl.ebd.basedata.ExpenseTypeAccountMapping</bizUnitPK>
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>ExpenseTypeAccountMapping</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[ExpenseTypeAccountMapping].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>creator</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[creator].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lastUpdateUser</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[lastUpdateUser].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entry</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[Entry].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingEntry" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entry_accountView</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[Entry_accountView].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.master.account.app" />
+                <key name="name" value="AccountView" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>BillTypeEntry</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[BillTypeEntry].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingBillTypeEntry" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>CU</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[CU].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="CtrlUnit" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>asstType</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[asstType].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.master.auxacct.app" />
+                <key name="name" value="AsstActType" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>expenseType</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[expenseType].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.cp.bc.app" />
+                <key name="name" value="ExpenseType" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>NewUnit0</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="creator" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit1</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit1].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit1" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit2</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateUser" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit3</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit3].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit3" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>simpleName</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="simpleName" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="simpleName" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>description</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="description" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="description" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>createTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="createTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="createTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.seq</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.seq].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>bfb26a21-2e85-49d9-8369-da63c97ab656</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.seq" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="seq" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>aa296efd-f5e4-48c5-ad4b-4db789e28bc5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[aa296efd-f5e4-48c5-ad4b-4db789e28bc5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>cd37e9a4-a7c0-43c0-b2a2-6a33cb1d2d58</key>
+                    <parentUnit>
+                        <key name="name" value="aa296efd-f5e4-48c5-ad4b-4db789e28bc5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>0457577c-f4ce-4a07-a24f-d715f9a8b700</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[0457577c-f4ce-4a07-a24f-d715f9a8b700].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ad6958f6-d36a-4f6b-84d7-6c4c47924a1b</key>
+                    <parentUnit>
+                        <key name="name" value="0457577c-f4ce-4a07-a24f-d715f9a8b700" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="parent" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entry.accountView.number</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.accountView.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>8889be54-396d-4e78-b00d-13d3f091d6f0</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.accountView.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry_accountView" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>dd466997-7772-4ed4-a08e-fb0838e37433</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[dd466997-7772-4ed4-a08e-fb0838e37433].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>3b590fd0-aaca-44c5-bbee-fd04881f221b</key>
+                    <parentUnit>
+                        <key name="name" value="dd466997-7772-4ed4-a08e-fb0838e37433" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accountView" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>d9e8c926-281f-408f-93fd-4f6ce3181162</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[d9e8c926-281f-408f-93fd-4f6ce3181162].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>1f6c831f-4770-4e01-8279-89d2054c22c2</key>
+                    <parentUnit>
+                        <key name="name" value="d9e8c926-281f-408f-93fd-4f6ce3181162" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry_accountView" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entry.asstActItemID</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemID].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>d4b8134c-e453-474f-a26d-3c423c22ac2a</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.asstActItemID" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="asstActItemID" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.asstActItemNumber</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemNumber].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>fa4c3bc2-e931-457e-abe1-ca0d20209352</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.asstActItemNumber" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="asstActItemNumber" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entry.asstActItemName</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemName].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>01e5cae5-e8ca-48f7-a785-1dcc3973ab87</key>
+                    <parentUnit>
+                        <key name="name" value="Entry.asstActItemName" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="asstActItemName" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>aacd15e7-8581-4de2-9cc4-4f06020ff65d</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[aacd15e7-8581-4de2-9cc4-4f06020ff65d].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>9452ecb1-b441-4b78-b8cf-939024372e99</key>
+                    <parentUnit>
+                        <key name="name" value="aacd15e7-8581-4de2-9cc4-4f06020ff65d" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>9f7de5e4-1673-4a2c-ba66-b9b4b0762d9b</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[9f7de5e4-1673-4a2c-ba66-b9b4b0762d9b].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>f465f283-e7e3-4995-a6f1-e57f0ad6fe01</key>
+                    <parentUnit>
+                        <key name="name" value="9f7de5e4-1673-4a2c-ba66-b9b4b0762d9b" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="BillTypeEntry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="parent" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>543ada13-6d34-4fda-94a5-14dc53d45df4</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[543ada13-6d34-4fda-94a5-14dc53d45df4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>fe3971dd-32bf-43e6-bdb4-6c6adf5cf4f6</key>
+                    <parentUnit>
+                        <key name="name" value="543ada13-6d34-4fda-94a5-14dc53d45df4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="ExpenseTypeAccountMapping" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="CU" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>cc6ad128-e16c-4d9a-b4c3-1c43e99c02a2</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[cc6ad128-e16c-4d9a-b4c3-1c43e99c02a2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>f51492b1-116b-4e94-96d7-7369f305a259</key>
+                    <parentUnit>
+                        <key name="name" value="cc6ad128-e16c-4d9a-b4c3-1c43e99c02a2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="CU" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>CU.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>1b101904-2692-42f8-9f81-ca3227936b16</key>
+                    <parentUnit>
+                        <key name="name" value="CU.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="CU" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>CU.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>f3f68b24-2a07-4b54-889a-942ff54c9cb2</key>
+                    <parentUnit>
+                        <key name="name" value="CU.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="CU" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>fb428e45-de6d-47b5-bb30-63a29876bf36</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[fb428e45-de6d-47b5-bb30-63a29876bf36].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>8967a007-591a-45ef-8a2f-0ec94bfc124a</key>
+                    <parentUnit>
+                        <key name="name" value="fb428e45-de6d-47b5-bb30-63a29876bf36" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="asstType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>92c65c8f-b7c8-4c80-84ba-f1186da15057</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[92c65c8f-b7c8-4c80-84ba-f1186da15057].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>c6770437-ec03-4726-8106-23763251abab</key>
+                    <parentUnit>
+                        <key name="name" value="92c65c8f-b7c8-4c80-84ba-f1186da15057" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="asstType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>asstType.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[asstType.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>c4dccb88-f8ef-47b9-b757-052c5fcc4def</key>
+                    <parentUnit>
+                        <key name="name" value="asstType.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="asstType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>b4876a83-0896-41e4-ae62-fcf0d1b64ebd</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[b4876a83-0896-41e4-ae62-fcf0d1b64ebd].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>33d9e70d-8228-4cde-a8a7-f85aa244b8bb</key>
+                    <parentUnit>
+                        <key name="name" value="b4876a83-0896-41e4-ae62-fcf0d1b64ebd" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entry" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="expenseType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>55b5f8d7-f07c-4d66-85dd-fa1f685dac00</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[55b5f8d7-f07c-4d66-85dd-fa1f685dac00].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>56a8264d-b00f-4ded-a849-80e5d4e6c731</key>
+                    <parentUnit>
+                        <key name="name" value="55b5f8d7-f07c-4d66-85dd-fa1f685dac00" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="expenseType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>expenseType.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>06a07bc3-1918-437e-b054-9de87bc8fa34</key>
+                    <parentUnit>
+                        <key name="name" value="expenseType.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="expenseType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>expenseType.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>16af403b-639b-4e4e-8a8a-bc7f46dc3ed1</key>
+                    <parentUnit>
+                        <key name="name" value="expenseType.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="expenseType" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+            <key name="name" value="ExpenseTypeAccountMappingQuery" />
+        </query>
+    </defaultFilter>
+    <defaultSorters>
+        <querySorterItem>
+            <propertyName>number</propertyName>
+            <sortType>ASC</sortType>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+            <configured>false</configured>
+        </querySorterItem>
+    </defaultSorters>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].queryPK[QueryPK].description</description>
+        <keyProperties>
+            <queryField>
+                <key name="name" value="id" />
+            </queryField>
+        </keyProperties>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>NewJoin0</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="creator" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit0" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit1" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin0" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin1</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lastUpdateUser" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit2" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit3" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>0fd8ac5c-f779-49fa-8922-f51574bc19ea</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entry" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>71f03c37-e5d7-4bbe-b296-bcb2c5c538e7</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="aa296efd-f5e4-48c5-ad4b-4db789e28bc5" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="0457577c-f4ce-4a07-a24f-d715f9a8b700" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="0fd8ac5c-f779-49fa-8922-f51574bc19ea" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>3a122e20-7f52-4037-a4a3-99a21df4f494</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entry" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entry_accountView" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0c5cd05d-cd25-4aaa-a80c-f39965cd214d</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="dd466997-7772-4ed4-a08e-fb0838e37433" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="d9e8c926-281f-408f-93fd-4f6ce3181162" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="3a122e20-7f52-4037-a4a3-99a21df4f494" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>1db3af25-652e-4987-8ca3-9296914eaa05</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="BillTypeEntry" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>34dd2f91-6d75-464d-8f13-f888f1b89e4f</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="aacd15e7-8581-4de2-9cc4-4f06020ff65d" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="9f7de5e4-1673-4a2c-ba66-b9b4b0762d9b" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="1db3af25-652e-4987-8ca3-9296914eaa05" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>99ce7c80-c927-40ea-b4bf-f66d03e8112f</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="ExpenseTypeAccountMapping" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="CU" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>4acbd5fa-9b53-4ad3-9f5b-f4ac5bf66a9e</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="543ada13-6d34-4fda-94a5-14dc53d45df4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="cc6ad128-e16c-4d9a-b4c3-1c43e99c02a2" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="99ce7c80-c927-40ea-b4bf-f66d03e8112f" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>65553c99-9e18-4e1f-af36-9bec81f27a32</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entry" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="asstType" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>188ce729-e744-4b5e-bd77-1ae86ff53df9</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="fb428e45-de6d-47b5-bb30-63a29876bf36" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="92c65c8f-b7c8-4c80-84ba-f1186da15057" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="65553c99-9e18-4e1f-af36-9bec81f27a32" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+        <join>
+            <name>f7cc2b27-1acf-4f4f-8b0f-1f59e9f4df62</name>
+            <formulaString>#0</formulaString>
+            <type>INNER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entry" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="expenseType" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>6373de80-ddd7-48ee-83f1-f3d615269b5e</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="b4876a83-0896-41e4-ae62-fcf0d1b64ebd" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="55b5f8d7-f07c-4d66-85dd-fa1f685dac00" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="f7cc2b27-1acf-4f4f-8b0f-1f59e9f4df62" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.ebd.basedata.app" />
+                <key name="name" value="ExpenseTypeAccountMappingQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用类型科目对照表" />
+            <lang locale="zh_HK" value="費用類型科目對照表" />
+            <lang locale="zh_TW" value="費用類型科目對照表" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].defaultSorters.querySorterItemextendedProperty.ColWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].defaultSorters.querySorterItemextendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].defaultSorters.querySorterItemextendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].defaultSorters.querySorterItemextendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].defaultSorters.querySorterItemextendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单级基础资料查询" />
+            <lang locale="zh_HK" value="單級基礎資料查詢" />
+            <lang locale="zh_TW" value="單級基礎資料查詢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.ColWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.F7WindowTitle">
+            <lang locale="en_US" value="com.kingdee.eas.custom.gl.ebd.basedata.client.BasedataResource.ExpenseTypeAccountMappingQueryF7WindowTitle" />
+            <lang locale="zh_CN" value="com.kingdee.eas.custom.gl.ebd.basedata.client.BasedataResource.ExpenseTypeAccountMappingQueryF7WindowTitle" />
+            <lang locale="zh_TW" value="com.kingdee.eas.custom.gl.ebd.basedata.client.BasedataResource.ExpenseTypeAccountMappingQueryF7WindowTitle" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="费用类型科目对照表" />
+            <lang locale="zh_CN" value="费用类型科目对照表" />
+            <lang locale="zh_TW" value="费用类型科目对照表" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[BillTypeEntry].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[CU].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[Entry].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[Entry_accountView].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[ExpenseTypeAccountMapping].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[asstType].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[creator].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[expenseType].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].subObjects.subEntity[lastUpdateUser].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[0457577c-f4ce-4a07-a24f-d715f9a8b700].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[543ada13-6d34-4fda-94a5-14dc53d45df4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[55b5f8d7-f07c-4d66-85dd-fa1f685dac00].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[92c65c8f-b7c8-4c80-84ba-f1186da15057].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[9f7de5e4-1673-4a2c-ba66-b9b4b0762d9b].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit1].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[NewUnit3].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[aa296efd-f5e4-48c5-ad4b-4db789e28bc5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[aacd15e7-8581-4de2-9cc4-4f06020ff65d].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[b4876a83-0896-41e4-ae62-fcf0d1b64ebd].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[cc6ad128-e16c-4d9a-b4c3-1c43e99c02a2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[d9e8c926-281f-408f-93fd-4f6ce3181162].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[dd466997-7772-4ed4-a08e-fb0838e37433].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.propertyUnit[fb428e45-de6d-47b5-bb30-63a29876bf36].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="管理单元" />
+            <lang locale="zh_HK" value="管理單元" />
+            <lang locale="zh_TW" value="管理單元" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[CU.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="编码" />
+            <lang locale="zh_HK" value="編碼" />
+            <lang locale="zh_TW" value="編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.accountView.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="科目编码" />
+            <lang locale="zh_HK" value="科目編碼" />
+            <lang locale="zh_TW" value="科目編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.accountView.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.accountView.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.accountView.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemID].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核算项ID" />
+            <lang locale="zh_HK" value="核算項ID" />
+            <lang locale="zh_TW" value="核算項ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemID].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemID].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemName].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核算项名称" />
+            <lang locale="zh_HK" value="核算項名稱" />
+            <lang locale="zh_TW" value="核算項名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemName].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemName].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemNumber].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核算项编码" />
+            <lang locale="zh_HK" value="核算項編碼" />
+            <lang locale="zh_TW" value="核算項編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemNumber].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.asstActItemNumber].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.seq].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据分录序列号" />
+            <lang locale="zh_HK" value="單據分錄序列號" />
+            <lang locale="zh_TW" value="單據分錄序列號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.seq].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[Entry.seq].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[asstType.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="核算项目" />
+            <lang locale="zh_HK" value="核算項目" />
+            <lang locale="zh_TW" value="核算項目" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[asstType.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[asstType.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[asstType.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建时间" />
+            <lang locale="zh_HK" value="創建時間" />
+            <lang locale="zh_TW" value="創建時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[createTime].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.name].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[creator.number].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="描述" />
+            <lang locale="zh_HK" value="描述" />
+            <lang locale="zh_TW" value="描述" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[description].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用类型名称" />
+            <lang locale="zh_HK" value="費用類型名稱" />
+            <lang locale="zh_TW" value="費用類型名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用类型编码" />
+            <lang locale="zh_HK" value="費用類型編碼" />
+            <lang locale="zh_TW" value="費用類型編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[expenseType.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[id].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="最后修改时间" />
+            <lang locale="zh_HK" value="最後修改時間" />
+            <lang locale="zh_TW" value="最後修改時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateTime].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.name].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[lastUpdateUser.number].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="名称" />
+            <lang locale="zh_HK" value="名稱" />
+            <lang locale="zh_TW" value="名稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[name].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="编码" />
+            <lang locale="zh_HK" value="編碼" />
+            <lang locale="zh_TW" value="編碼" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[number].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="简称" />
+            <lang locale="zh_HK" value="簡稱" />
+            <lang locale="zh_TW" value="簡稱" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].extendedProperty.colWidthInKDTable">
+            <lang locale="en_US" value="50" />
+            <lang locale="zh_CN" value="50" />
+            <lang locale="zh_TW" value="50" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="false" />
+            <lang locale="zh_CN" value="false" />
+            <lang locale="zh_TW" value="false" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.ebd.basedata.app.ExpenseTypeAccountMappingQuery].units.queryField[simpleName].extendedProperty.isVisibleForKDTable">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+    </resource>
+</joinQuery>
+

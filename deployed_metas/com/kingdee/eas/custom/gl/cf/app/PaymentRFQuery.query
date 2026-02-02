@@ -1,0 +1,3544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<joinQuery xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.gl.cf.app</package>
+    <name>PaymentRFQuery</name>
+    <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].alias</alias>
+    <description>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].description</description>
+    <userDefined>false</userDefined>
+    <reportDataSource />
+    <bizUnitPK>com.kingdee.eas.custom.gl.cf.PaymentRF</bizUnitPK>
+    <connectionProvider />
+    <subObjects>
+        <subEntity>
+            <name>PaymentRF</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[PaymentRF].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRF" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>auditor</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[auditor].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>creator</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[creator].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>lastUpdateUser</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[lastUpdateUser].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>handler</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[handler].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.base.permission.app" />
+                <key name="name" value="User" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>period</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[period].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Period" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>company</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[company].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.org.app" />
+                <key name="name" value="CompanyOrgUnit" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entrys</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFEntry" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entrys_bankOur</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_bankOur].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Bank" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entrys_accountOur</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_accountOur].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="AccountBank" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entrys_bankOpposite</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_bankOpposite].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Bank" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>Entrys_accountOpposite</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_accountOpposite].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="AccountBank" />
+            </entityRef>
+        </subEntity>
+        <subEntity>
+            <name>bank</name>
+            <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[bank].alias</alias>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <entityRef>
+                <key name="package" value="com.kingdee.eas.basedata.assistant.app" />
+                <key name="name" value="Bank" />
+            </entityRef>
+        </subEntity>
+    </subObjects>
+    <units>
+        <propertyUnit>
+            <name>NewUnit0</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit0].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit0" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="auditor" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit1</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit1].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit1" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit2</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit2].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit2" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="creator" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit3</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit3].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit3" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit4</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateUser" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit5</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit5].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit5" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bizDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bizDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="bizDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bizDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>description</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[description].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="description" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="description" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>createTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[createTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="createTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="createTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateTime</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateTime].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Timestamp</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateTime" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="lastUpdateTime" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[auditor.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>auditor.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[auditor.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="auditor.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="auditor" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[creator.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>creator.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[creator.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="creator.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="creator" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateUser.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>lastUpdateUser.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateUser.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="lastUpdateUser.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="lastUpdateUser" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.number</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[handler.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>handler.name</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[handler.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="handler.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>NewUnit9</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit9].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit9" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="handler" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>NewUnit8</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit8].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="NewUnit8" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="handler" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Fivouchered</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Fivouchered].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Boolean</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>0</key>
+                    <parentUnit>
+                        <key name="name" value="Fivouchered" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="Fivouchered" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>contractNum</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[contractNum].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>17acd047-eb5d-4e51-8d86-83a7b93cd1ba</key>
+                    <parentUnit>
+                        <key name="name" value="contractNum" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="contractNum" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isSameIndustry</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isSameIndustry].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>fe1cfdb3-e61f-4e42-9462-3a7012d9ce85</key>
+                    <parentUnit>
+                        <key name="name" value="isSameIndustry" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isSameIndustry" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isPledge</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isPledge].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>650c6333-cf20-472d-8cc9-0f546b2bdac0</key>
+                    <parentUnit>
+                        <key name="name" value="isPledge" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isPledge" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>isBail</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isBail].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>c6d37fff-be4f-4825-a346-d0ceb9ac7db3</key>
+                    <parentUnit>
+                        <key name="name" value="isBail" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="isBail" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>period.number</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[period.number].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2e2c901a-a747-4273-86de-86313c7a57c1</key>
+                    <parentUnit>
+                        <key name="name" value="period.number" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="period" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="number" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>27fb5ee9-65ed-4be6-acb4-e5209d4a94c4</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[27fb5ee9-65ed-4be6-acb4-e5209d4a94c4].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>d7a6e602-e04c-4bd5-b433-1b69d55a04aa</key>
+                    <parentUnit>
+                        <key name="name" value="27fb5ee9-65ed-4be6-acb4-e5209d4a94c4" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="period" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>14451263-fa4b-4d26-8262-c696730ef47c</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[14451263-fa4b-4d26-8262-c696730ef47c].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>582a7563-f081-4be0-8b76-71fcee89456d</key>
+                    <parentUnit>
+                        <key name="name" value="14451263-fa4b-4d26-8262-c696730ef47c" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="period" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>company.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[company.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>6597847b-e1f0-4c50-a7c4-e67beec75209</key>
+                    <parentUnit>
+                        <key name="name" value="company.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>666a92a6-bcd3-412b-8192-bfd36e6e6047</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[666a92a6-bcd3-412b-8192-bfd36e6e6047].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>ba617611-fa30-42a9-b0f7-0d2bf6f74319</key>
+                    <parentUnit>
+                        <key name="name" value="666a92a6-bcd3-412b-8192-bfd36e6e6047" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="company" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>aabf58b3-816b-4bc4-a27e-28fdc4d7d735</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[aabf58b3-816b-4bc4-a27e-28fdc4d7d735].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>054b9eab-d3a7-4b6b-a9fe-2053614e53d8</key>
+                    <parentUnit>
+                        <key name="name" value="aabf58b3-816b-4bc4-a27e-28fdc4d7d735" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="company" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>periodDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[periodDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>b7d6b47a-8e58-4d79-bddf-3ebe78842156</key>
+                    <parentUnit>
+                        <key name="name" value="periodDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="periodDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>loanType</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[loanType].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>c10c4e50-cc04-4aac-b2f6-a9d386da9991</key>
+                    <parentUnit>
+                        <key name="name" value="loanType" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="loanType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>errorMsg4Voucher</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[errorMsg4Voucher].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>d3cff14d-f4f0-44e4-b7f3-7cfcdfd13d4a</key>
+                    <parentUnit>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="errorMsg4Voucher" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>expenseKind</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[expenseKind].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>43104c94-ae62-4f10-a59b-7460cd7a0e6f</key>
+                    <parentUnit>
+                        <key name="name" value="expenseKind" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="expenseKind" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.seq</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.seq].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Int</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ec4376ba-2aa4-4be8-80f6-cce5dd5edcb5</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.seq" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="seq" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>a2b789cf-64ea-4d61-b1e3-15704301b037</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[a2b789cf-64ea-4d61-b1e3-15704301b037].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>15d6494e-f49e-4db9-bf8f-736639abe7c1</key>
+                    <parentUnit>
+                        <key name="name" value="a2b789cf-64ea-4d61-b1e3-15704301b037" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>4c32c046-0189-4bff-a0f7-d6b013986822</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[4c32c046-0189-4bff-a0f7-d6b013986822].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>71d395ce-795d-4a37-9ed4-3ba674c2396a</key>
+                    <parentUnit>
+                        <key name="name" value="4c32c046-0189-4bff-a0f7-d6b013986822" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="parent" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.payNo</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payNo].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>04141db2-6381-46e5-aa3e-d3d0d6d65678</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.payNo" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payNo" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.expenseType</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.expenseType].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2e04611f-21e0-49f9-bb21-f9aff70ec3a4</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.expenseType" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="expenseType" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.payObj</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payObj].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>76edb4f5-9ec4-4a73-b020-172bdfae4b3e</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.payObj" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payObj" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.payDate</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payDate].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Date</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>1542a8dd-1a5c-4db3-a9d5-9a01d7d6b8d8</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.payDate" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="payDate" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.amount</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.amount].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>Number</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>da08fec7-0ffe-4a18-82bf-e68a6bbbb706</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.amount" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="amount" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.settlement</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.settlement].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>53b7133e-d914-409d-9dbb-cd3998e84ad9</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.settlement" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="settlement" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.bankOur.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOur.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>033d5d71-7d5b-431e-bdfb-1f60bebd1ada</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.bankOur.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_bankOur" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>d6143ac6-919a-448c-a91e-7c2dd47eaf87</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d6143ac6-919a-448c-a91e-7c2dd47eaf87].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>23c765a5-8082-46d9-b53b-12930e723f23</key>
+                    <parentUnit>
+                        <key name="name" value="d6143ac6-919a-448c-a91e-7c2dd47eaf87" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankOur" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>5b6d9e75-4bf8-41a9-83e5-90aa75eef488</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[5b6d9e75-4bf8-41a9-83e5-90aa75eef488].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>38b15b53-3aec-48cf-befa-2fefd5580896</key>
+                    <parentUnit>
+                        <key name="name" value="5b6d9e75-4bf8-41a9-83e5-90aa75eef488" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_bankOur" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.accountOur.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOur.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>4a4aa3cb-10ea-46d4-a86d-8ad820afaba2</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.accountOur.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_accountOur" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>c8d3500c-9d42-4c39-9b46-d81636ea6214</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[c8d3500c-9d42-4c39-9b46-d81636ea6214].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>72659303-8ed5-41fd-845b-de6b8f66d5c6</key>
+                    <parentUnit>
+                        <key name="name" value="c8d3500c-9d42-4c39-9b46-d81636ea6214" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accountOur" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>d4b4da23-6f5e-41b9-ae85-a9e618405225</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d4b4da23-6f5e-41b9-ae85-a9e618405225].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>213b79a9-68b0-4222-b60b-2a49442286e7</key>
+                    <parentUnit>
+                        <key name="name" value="d4b4da23-6f5e-41b9-ae85-a9e618405225" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_accountOur" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.accountNumOur</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOur].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ea8a1ea1-b2da-4c22-a130-5c6d407850c3</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.accountNumOur" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accountNumOur" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.bankOpposite.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOpposite.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7b30727b-5cda-4a47-99a4-86e010874818</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.bankOpposite.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_bankOpposite" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>df6e07fd-558a-4a05-b519-fb536964805f</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[df6e07fd-558a-4a05-b519-fb536964805f].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>b2f41de3-5fb6-4eec-9d4c-10e92b013b81</key>
+                    <parentUnit>
+                        <key name="name" value="df6e07fd-558a-4a05-b519-fb536964805f" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankOpposite" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>2fdc9d15-af8e-4ace-a392-a9acdeb5e00a</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[2fdc9d15-af8e-4ace-a392-a9acdeb5e00a].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>758d4f33-d9e9-4af4-a58e-f6926e506906</key>
+                    <parentUnit>
+                        <key name="name" value="2fdc9d15-af8e-4ace-a392-a9acdeb5e00a" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_bankOpposite" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.accountOpposite.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOpposite.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>bfa5c6e0-32cf-4c8a-a81b-0518fc694fa2</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.accountOpposite.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_accountOpposite" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>d1cdd9e8-2b49-4766-963d-a90c6c6cb29c</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d1cdd9e8-2b49-4766-963d-a90c6c6cb29c].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>3116e133-48f1-4cbb-8e15-7c912ff8faf8</key>
+                    <parentUnit>
+                        <key name="name" value="d1cdd9e8-2b49-4766-963d-a90c6c6cb29c" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accountOpposite" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>102e674b-f3bc-4707-81d8-56232bffb614</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[102e674b-f3bc-4707-81d8-56232bffb614].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>1f04ebf0-4c6e-4ac5-a5e6-ed5cd0f729d1</key>
+                    <parentUnit>
+                        <key name="name" value="102e674b-f3bc-4707-81d8-56232bffb614" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys_accountOpposite" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.accountNumOpposite</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOpposite].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>2a759509-3c5c-4142-bd96-348bcf1e5b36</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.accountNumOpposite" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="accountNumOpposite" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>bank.name</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bank.name].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>13935d5c-9214-44c7-8a7e-c20041274805</key>
+                    <parentUnit>
+                        <key name="name" value="bank.name" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="bank" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="name" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <propertyUnit>
+            <name>11d66f96-0dab-46d0-97c1-0f164b491347</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[11d66f96-0dab-46d0-97c1-0f164b491347].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>a3fe959a-2489-4dc3-9104-d22a55a0b15a</key>
+                    <parentUnit>
+                        <key name="name" value="11d66f96-0dab-46d0-97c1-0f164b491347" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bank" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <propertyUnit>
+            <name>ce5184f8-1f5e-47ee-8fcd-e648561745db</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[ce5184f8-1f5e-47ee-8fcd-e648561745db].displayName</displayName>
+            <groupType />
+            <isSelector>false</isSelector>
+            <isFilter>false</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType />
+            <propertyRefs>
+                <propertyRef>
+                    <key>62ff68f1-5d94-4c0e-96c9-9fe733224b53</key>
+                    <parentUnit>
+                        <key name="name" value="ce5184f8-1f5e-47ee-8fcd-e648561745db" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="bank" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </propertyUnit>
+        <queryField>
+            <name>Entrys.entryID</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.entryID].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>ec106982-83cf-4d62-afc5-544e4b007f92</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.entryID" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="entryID" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.id</name>
+            <userDefined>false</userDefined>
+            <formulaString />
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.id].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>false</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>180df7ee-c689-4b5a-96c7-be920c3256a0</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.id" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="id" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>dataSouce</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[dataSouce].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>7d8192cf-385b-4c58-84fe-25806e225adf</key>
+                    <parentUnit>
+                        <key name="name" value="dataSouce" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="PaymentRF" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="dataSouce" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+        <queryField>
+            <name>Entrys.bankOurTxt</name>
+            <userDefined>false</userDefined>
+            <formulaString>#0</formulaString>
+            <constString />
+            <displayName>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOurTxt].displayName</displayName>
+            <groupType />
+            <isSelector>true</isSelector>
+            <isFilter>true</isFilter>
+            <isSorter>true</isSorter>
+            <isParameter>false</isParameter>
+            <returnType>String</returnType>
+            <propertyRefs>
+                <propertyRef>
+                    <key>78f95ba8-fed1-4e24-9404-9f07a7699cb5</key>
+                    <parentUnit>
+                        <key name="name" value="Entrys.bankOurTxt" />
+                    </parentUnit>
+                    <subEntity>
+                        <key name="name" value="Entrys" />
+                    </subEntity>
+                    <refProperty>
+                        <key name="name" value="bankOurTxt" />
+                    </refProperty>
+                </propertyRef>
+            </propertyRefs>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </queryField>
+    </units>
+    <defaultFilter>
+        <name>defaultFilter</name>
+        <formulaString />
+        <query>
+            <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+            <key name="name" value="PaymentRFQuery" />
+        </query>
+    </defaultFilter>
+    <defaultSorters>
+        <querySorterItem>
+            <propertyName>number</propertyName>
+            <sortType>ASC</sortType>
+            <userDefined>false</userDefined>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+            <configured>false</configured>
+        </querySorterItem>
+    </defaultSorters>
+    <queryPK>
+        <name>QueryPK</name>
+        <alias>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].queryPK[QueryPK].alias</alias>
+        <description>joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].queryPK[QueryPK].description</description>
+        <keyProperties>
+            <queryField>
+                <key name="name" value="id" />
+            </queryField>
+            <queryField>
+                <key name="name" value="Entrys.id" />
+            </queryField>
+        </keyProperties>
+    </queryPK>
+    <isDistinct>false</isDistinct>
+    <joins>
+        <join>
+            <name>NewJoin0</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="auditor" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit0" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit1" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin0" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin1</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="creator" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit2" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit3" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin2</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="lastUpdateUser" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit5" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin2" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>NewJoin4</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="handler" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>0</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="NewUnit9" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="NewUnit8" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="NewJoin4" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>cc55dcdb-d8f6-40fa-a89f-8d0310b6f4a9</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="period" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>30788ce7-b7a1-4518-b974-da5a76bef219</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="27fb5ee9-65ed-4be6-acb4-e5209d4a94c4" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="14451263-fa4b-4d26-8262-c696730ef47c" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="cc55dcdb-d8f6-40fa-a89f-8d0310b6f4a9" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>2c342e6d-941d-4a18-a78f-ff1ec15927d1</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="company" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>7818bdb6-00a1-4426-84ad-849f8b8c8c5f</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="666a92a6-bcd3-412b-8192-bfd36e6e6047" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="aabf58b3-816b-4bc4-a27e-28fdc4d7d735" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="2c342e6d-941d-4a18-a78f-ff1ec15927d1" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>42a6a69e-8be3-4cbf-be96-27c0c1041419</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entrys" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>c492a6bb-89af-4d2e-973c-f151f554cd41</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="a2b789cf-64ea-4d61-b1e3-15704301b037" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="4c32c046-0189-4bff-a0f7-d6b013986822" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="42a6a69e-8be3-4cbf-be96-27c0c1041419" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>a8112815-c615-426d-ad0e-2fcb661c4945</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entrys_bankOur" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>31890e74-c8ee-45e5-97d0-054966935c55</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="d6143ac6-919a-448c-a91e-7c2dd47eaf87" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="5b6d9e75-4bf8-41a9-83e5-90aa75eef488" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="a8112815-c615-426d-ad0e-2fcb661c4945" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>d966e52d-1fbd-4497-9cfb-76e4bd73b0f6</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entrys_accountOur" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>07eaa141-79a6-4ded-a24a-21649b4cc841</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="c8d3500c-9d42-4c39-9b46-d81636ea6214" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="d4b4da23-6f5e-41b9-ae85-a9e618405225" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="d966e52d-1fbd-4497-9cfb-76e4bd73b0f6" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>60998718-538e-4ef7-b8d9-5c7103a0a22a</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entrys_bankOpposite" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>bb255779-f5a2-4ef6-a743-139feedc38fe</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="df6e07fd-558a-4a05-b519-fb536964805f" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="2fdc9d15-af8e-4ace-a392-a9acdeb5e00a" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="60998718-538e-4ef7-b8d9-5c7103a0a22a" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>ab3b6459-74de-4f68-99cc-a6839a2d7814</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="Entrys" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="Entrys_accountOpposite" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>d27ecd2d-13d1-4600-baf1-6ed891872540</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="d1cdd9e8-2b49-4766-963d-a90c6c6cb29c" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="102e674b-f3bc-4707-81d8-56232bffb614" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="ab3b6459-74de-4f68-99cc-a6839a2d7814" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+        <join>
+            <name>ef4fa131-eff2-4845-8302-a46257321155</name>
+            <formulaString>#0</formulaString>
+            <type>LEFT OUTER JOIN</type>
+            <leftObject>
+                <key name="name" value="PaymentRF" />
+            </leftObject>
+            <rightObject>
+                <key name="name" value="bank" />
+            </rightObject>
+            <joinItems>
+                <joinItem>
+                    <name>f4643fa4-13bb-476f-a5ed-d934dde5c45d</name>
+                    <compareType>=</compareType>
+                    <leftField>
+                        <key name="name" value="11d66f96-0dab-46d0-97c1-0f164b491347" />
+                    </leftField>
+                    <rightField>
+                        <key name="name" value="ce5184f8-1f5e-47ee-8fcd-e648561745db" />
+                    </rightField>
+                    <join>
+                        <key name="name" value="ef4fa131-eff2-4845-8302-a46257321155" />
+                    </join>
+                </joinItem>
+            </joinItems>
+            <query>
+                <key name="package" value="com.kingdee.eas.custom.gl.cf.app" />
+                <key name="name" value="PaymentRFQuery" />
+            </query>
+        </join>
+    </joins>
+    <resource>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用红冲" />
+            <lang locale="zh_HK" value="費用紅沖" />
+            <lang locale="zh_TW" value="費用紅沖" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].defaultSorters.querySorterItemextendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="多分录基础单据模板" />
+            <lang locale="zh_CN" value="多分录基础单据模板" />
+            <lang locale="zh_TW" value="多分录基础单据模板" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="多分录基础单据查询" />
+            <lang locale="zh_HK" value="多分錄基礎單據查詢" />
+            <lang locale="zh_TW" value="多分錄基礎單據查詢" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].extendedProperty.F7WindowTitle">
+            <lang locale="en_US" value="com.kingdee.eas.custom.gl.cf.client.CfResource.PaymentRFQueryF7WindowTitle" />
+            <lang locale="zh_CN" value="com.kingdee.eas.custom.gl.cf.client.CfResource.PaymentRFQueryF7WindowTitle" />
+            <lang locale="zh_TW" value="com.kingdee.eas.custom.gl.cf.client.CfResource.PaymentRFQueryF7WindowTitle" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].extendedProperty.f7WindowTitle">
+            <lang locale="en_US" value="费用红冲" />
+            <lang locale="zh_CN" value="费用红冲" />
+            <lang locale="zh_TW" value="费用红冲" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].queryPK[QueryPK].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].queryPK[QueryPK].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_accountOpposite].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_accountOur].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_bankOpposite].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[Entrys_bankOur].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[PaymentRF].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[auditor].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[bank].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[company].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[creator].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[handler].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[lastUpdateUser].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].subObjects.subEntity[period].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[102e674b-f3bc-4707-81d8-56232bffb614].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[11d66f96-0dab-46d0-97c1-0f164b491347].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[14451263-fa4b-4d26-8262-c696730ef47c].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[27fb5ee9-65ed-4be6-acb4-e5209d4a94c4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[2fdc9d15-af8e-4ace-a392-a9acdeb5e00a].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[4c32c046-0189-4bff-a0f7-d6b013986822].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[5b6d9e75-4bf8-41a9-83e5-90aa75eef488].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[666a92a6-bcd3-412b-8192-bfd36e6e6047].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit0].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit1].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit2].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit3].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit4].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit5].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit8].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[NewUnit9].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[a2b789cf-64ea-4d61-b1e3-15704301b037].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[aabf58b3-816b-4bc4-a27e-28fdc4d7d735].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[c8d3500c-9d42-4c39-9b46-d81636ea6214].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[ce5184f8-1f5e-47ee-8fcd-e648561745db].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d1cdd9e8-2b49-4766-963d-a90c6c6cb29c].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d4b4da23-6f5e-41b9-ae85-a9e618405225].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[d6143ac6-919a-448c-a91e-7c2dd47eaf87].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.propertyUnit[df6e07fd-558a-4a05-b519-fb536964805f].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOpposite].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="对方账号" />
+            <lang locale="zh_HK" value="對方賬號" />
+            <lang locale="zh_TW" value="對方賬號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOpposite].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOpposite].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOur].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="本方账号" />
+            <lang locale="zh_HK" value="本方賬號" />
+            <lang locale="zh_TW" value="本方賬號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOur].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountNumOur].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOpposite.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="对方账户" />
+            <lang locale="zh_HK" value="對方賬戶" />
+            <lang locale="zh_TW" value="對方賬戶" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOpposite.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOpposite.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOpposite.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOur.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="本方账户" />
+            <lang locale="zh_HK" value="本方賬戶" />
+            <lang locale="zh_TW" value="本方賬戶" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOur.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOur.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.accountOur.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.amount].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="付款金额" />
+            <lang locale="zh_HK" value="付款金額" />
+            <lang locale="zh_TW" value="付款金額" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.amount].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.amount].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOpposite.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="对方银行" />
+            <lang locale="zh_HK" value="對方銀行" />
+            <lang locale="zh_TW" value="對方銀行" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOpposite.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOpposite.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOpposite.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOur.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="本方银行" />
+            <lang locale="zh_HK" value="本方銀行" />
+            <lang locale="zh_TW" value="本方銀行" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOur.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOur.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOur.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOurTxt].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="本方银行" />
+            <lang locale="zh_HK" value="本方銀行" />
+            <lang locale="zh_TW" value="本方銀行" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOurTxt].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.bankOurTxt].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.entryID].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="源分录ID" />
+            <lang locale="zh_HK" value="源分錄ID" />
+            <lang locale="zh_TW" value="源分錄ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.entryID].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.entryID].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.expenseType].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用类型" />
+            <lang locale="zh_HK" value="費用類型" />
+            <lang locale="zh_TW" value="費用類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.expenseType].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.expenseType].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="ID" />
+            <lang locale="zh_HK" value="ID" />
+            <lang locale="zh_TW" value="ID" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="付款日期" />
+            <lang locale="zh_HK" value="付款日期" />
+            <lang locale="zh_TW" value="付款日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payNo].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="付款编号" />
+            <lang locale="zh_HK" value="付款編號" />
+            <lang locale="zh_TW" value="付款編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payNo].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payNo].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payObj].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="支付对象" />
+            <lang locale="zh_HK" value="支付對象" />
+            <lang locale="zh_TW" value="支付對象" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payObj].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.payObj].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.seq].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据分录序列号" />
+            <lang locale="zh_HK" value="單據分錄序列號" />
+            <lang locale="zh_TW" value="單據分錄序列號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.seq].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.seq].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.settlement].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="结算方式" />
+            <lang locale="zh_HK" value="結算方式" />
+            <lang locale="zh_TW" value="結算方式" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.settlement].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Entrys.settlement].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Fivouchered].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否生成凭证" />
+            <lang locale="zh_HK" value="是否生成憑證" />
+            <lang locale="zh_TW" value="是否生成憑證" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Fivouchered].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[Fivouchered].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[auditor.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[auditor.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bank.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="提款银行" />
+            <lang locale="zh_HK" value="提款銀行" />
+            <lang locale="zh_TW" value="提款銀行" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bank.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bank.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bank.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bizDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="业务日期" />
+            <lang locale="zh_HK" value="業務日期" />
+            <lang locale="zh_TW" value="業務日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bizDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[bizDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[company.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="公司" />
+            <lang locale="zh_HK" value="公司" />
+            <lang locale="zh_TW" value="公司" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[company.name].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[company.name].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[company.name].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[contractNum].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="贷款合同编号" />
+            <lang locale="zh_HK" value="貸款合同編號" />
+            <lang locale="zh_TW" value="貸款合同編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[contractNum].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[contractNum].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[createTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="创建时间" />
+            <lang locale="zh_HK" value="創建時間" />
+            <lang locale="zh_TW" value="創建時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[createTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[createTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[creator.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[creator.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[dataSouce].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="数据来源" />
+            <lang locale="zh_HK" value="數據來源" />
+            <lang locale="zh_TW" value="數據來源" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[dataSouce].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[dataSouce].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[description].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="参考信息" />
+            <lang locale="zh_HK" value="參考信息" />
+            <lang locale="zh_TW" value="參考信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[description].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[description].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[errorMsg4Voucher].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="预制证错误信息" />
+            <lang locale="zh_HK" value="預製證錯誤信息" />
+            <lang locale="zh_TW" value="預製證錯誤信息" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[errorMsg4Voucher].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[expenseKind].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="费用种类" />
+            <lang locale="zh_HK" value="費用種類" />
+            <lang locale="zh_TW" value="費用種類" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[expenseKind].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[expenseKind].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[handler.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[handler.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[id].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="null" />
+            <lang locale="zh_HK" value="null" />
+            <lang locale="zh_TW" value="null" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isBail].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否担保" />
+            <lang locale="zh_HK" value="是否擔保" />
+            <lang locale="zh_TW" value="是否擔保" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isBail].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isBail].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isPledge].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否质押" />
+            <lang locale="zh_HK" value="是否質押" />
+            <lang locale="zh_TW" value="是否質押" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isPledge].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isPledge].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isSameIndustry].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="是否同业" />
+            <lang locale="zh_HK" value="是否同業" />
+            <lang locale="zh_TW" value="是否同業" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isSameIndustry].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[isSameIndustry].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateTime].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="最后修改时间" />
+            <lang locale="zh_HK" value="最後修改時間" />
+            <lang locale="zh_TW" value="最後修改時間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateTime].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateUser.name].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="别名" />
+            <lang locale="zh_HK" value="別名" />
+            <lang locale="zh_TW" value="別名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[lastUpdateUser.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用户名" />
+            <lang locale="zh_HK" value="用戶名" />
+            <lang locale="zh_TW" value="用戶名" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[loanType].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="借款类型" />
+            <lang locale="zh_HK" value="借款類型" />
+            <lang locale="zh_TW" value="借款類型" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[loanType].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[loanType].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="单据编号" />
+            <lang locale="zh_HK" value="單據編號" />
+            <lang locale="zh_TW" value="單據編號" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[period.number].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="会计期间" />
+            <lang locale="zh_HK" value="會計期間" />
+            <lang locale="zh_TW" value="會計期間" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[period.number].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[period.number].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[period.number].extendedProperty.isUsingF7">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[periodDate].displayName">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="记账日期" />
+            <lang locale="zh_HK" value="記賬日期" />
+            <lang locale="zh_TW" value="記賬日期" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[periodDate].extendedProperty.isCommonQueryFilter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+        <rs key="joinQuery[com.kingdee.eas.custom.gl.cf.app.PaymentRFQuery].units.queryField[periodDate].extendedProperty.isCommonQuerySorter">
+            <lang locale="en_US" value="true" />
+            <lang locale="zh_CN" value="true" />
+            <lang locale="zh_TW" value="true" />
+        </rs>
+    </resource>
+</joinQuery>
+

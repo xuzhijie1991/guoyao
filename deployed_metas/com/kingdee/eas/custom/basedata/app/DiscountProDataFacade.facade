@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<facade xmlns="com.kingdee.bos.metadata">
+    <package>com.kingdee.eas.custom.basedata.app</package>
+    <name>DiscountProDataFacade</name>
+    <alias>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].alias</alias>
+    <description>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].description</description>
+    <userDefined>false</userDefined>
+    <bosType>896B6B48</bosType>
+    <stereoType>false</stereoType>
+    <businessImplName>com.kingdee.eas.custom.basedata.DiscountProDataFacade</businessImplName>
+    <businessControllerName>com.kingdee.eas.custom.basedata.app.DiscountProDataFacadeController</businessControllerName>
+    <accessLevel>public</accessLevel>
+    <subClassingMode>normal</subClassingMode>
+    <methods>
+        <method>
+            <name>data4OldTenantContract</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4OldTenantContract].alias</alias>
+            <description>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4OldTenantContract].description</description>
+            <innerID>5d6cb4fe-9019-4f55-94c6-258cbcf4a1e2</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType />
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+        <method>
+            <name>data4NewTenantContract</name>
+            <isListenerMethod>false</isListenerMethod>
+            <alias>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4NewTenantContract].alias</alias>
+            <description>facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4NewTenantContract].description</description>
+            <innerID>0dcd0b9e-ed1c-4452-85ee-d437803a41d0</innerID>
+            <accessLevel>public</accessLevel>
+            <subClassingMode>normal</subClassingMode>
+            <returnValueType />
+            <metadataRef />
+            <transactionAttribute>Supports</transactionAttribute>
+            <userDefined>false</userDefined>
+            <userDefinedLogic />
+            <exceptions>
+                <bizException>
+                    <key name="package" value="com.kingdee.eas.common" />
+                    <key name="name" value="EASBizException" />
+                </bizException>
+            </exceptions>
+            <configured>false</configured>
+        </method>
+    </methods>
+    <resource>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="贴息项目合并数据功能" />
+            <lang locale="zh_HK" value="貼息項目合併數據功能" />
+            <lang locale="zh_TW" value="貼息項目合併數據功能" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="用于将贴息项目的相关数据合并同时存储为新合同" />
+            <lang locale="zh_HK" value="用於將貼息項目的相關數據合併同時存儲為新合同" />
+            <lang locale="zh_TW" value="用於將貼息項目的相關數據合併同時存儲為新合同" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4NewTenantContract].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="新贴息合同数据计算" />
+            <lang locale="zh_HK" value="新貼息合同數據計算" />
+            <lang locale="zh_TW" value="新貼息合同數據計算" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4NewTenantContract].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="新合同需要将对应的现金流合并，然后保存为一条特殊的合同记录（使用特定标记规避其他逻辑），之后调用对应的收入分布测算逻辑，保存新信息" />
+            <lang locale="zh_HK" value="新合同需要將對應的現金流合併，然後保存為一條特殊的合同記錄（使用特定標記規避其他邏輯），之後調用對應的收入分佈測算邏輯，保存新信息" />
+            <lang locale="zh_TW" value="新合同需要將對應的現金流合併，然後保存為一條特殊的合同記錄（使用特定標記規避其他邏輯），之後調用對應的收入分佈測算邏輯，保存新信息" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4OldTenantContract].alias">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="历史贴息合同数据计算" />
+            <lang locale="zh_HK" value="歷史貼息合同數據計算" />
+            <lang locale="zh_TW" value="歷史貼息合同數據計算" />
+        </rs>
+        <rs key="facade[com.kingdee.eas.custom.basedata.app.DiscountProDataFacade].methods.method[data4OldTenantContract].description">
+            <lang locale="en_US" value="null" />
+            <lang locale="zh_CN" value="历史合同只需要将对应的收入合并，然后保存为一条特殊的合同记录（使用特定标记规避其他逻辑）" />
+            <lang locale="zh_HK" value="歷史合同只需要將對應的收入合併，然後保存為一條特殊的合同記錄（使用特定標記規避其他邏輯）" />
+            <lang locale="zh_TW" value="歷史合同只需要將對應的收入合併，然後保存為一條特殊的合同記錄（使用特定標記規避其他邏輯）" />
+        </rs>
+    </resource>
+</facade>
+
